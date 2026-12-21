@@ -1,5 +1,9 @@
 # Iodine Master Template – Emilia version
 
+> **Building something new? Follow the brand guide: [docs/BRAND-GUIDE.md](docs/BRAND-GUIDE.md).** It covers all new pages, product templates, emails and swipe cards. Existing pages don't change unless the brand owner asks.
+>
+> **Photos, for now (Dec 21, 2026):** Only use photos from the approved set. Use a placeholder for anything else. No AI-generated or stock product photos. The approved list will be added to the guide.
+
 **What this is:** a standalone copy of the Perfect Iodine product page.
 
 **Where it came from:** it's a copy of `/k` from the `ahnclub/perfect-iodine-previews` repo, taken on Dec 21, 2026 after the white space fix. That copy includes the full-width Key Benefits section, the frosted glass and the home-page colors. From here on, this repo is its own copy: changes here don't affect /k, and changes to /k don't come here.
