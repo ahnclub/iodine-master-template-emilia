@@ -6,7 +6,161 @@
 
 > **Only use photos from the approved set. Use a placeholder for anything else. No AI-generated or stock product photos.**
 
-The approved list will be added here. Until it is, no photo is confirmed as approved, so use a labeled placeholder in every photo spot on new work. Photos already in this repo are not automatically approved for new work.
+These 43 files (39 photos, 4 logos and icons) are the whole approved set. Anything not listed needs a labeled placeholder on new work, including other photos already in this repo.
+
+The photo files are not stored in this repo. Two are already here as smaller crops under other names, and are fine to use: `img/iodine_rocks.jpg` (from `split_iodine.jpg`) and `img/iodine_forest.jpg` (from `hero_activation.jpg`). The two Activation logos are in `img/` too. For any other photo, ask the brand owner for the file and use a labeled placeholder until you have it.
+
+### Approved photos by product
+
+**Perfect Iodine**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `split_iodine.jpg` | Perfect Iodine 500 mL | 1600 x 2000 |
+| `perfect_elements.jpg` | Perfect Iodine 500 mL | 1600 x 1360 |
+| `iodine_crystals_card.jpg` | Perfect Iodine 500 mL | 1400 x 1190 |
+| `iodine_crystals_portrait.jpg` | Perfect Iodine 500 mL | 1200 x 1500 |
+| `orbit_iodine.jpg` | Perfect Iodine 500 mL | 900 x 900 |
+| `cs_iodine_crystals_card.png` | Perfect Iodine 125 mL, Canadian label (cut-out, small images only) | 304 x 304 |
+| `detox_ian_factory.jpg` | Ian Clark with Perfect Iodine 500 mL and two small dropper bottles (not confirmed which product) | 2400 x 1335 |
+
+**Black Cumin Seed Oil**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `card_blackcumin.jpg` | Black Cumin Seed Oil | 1600 x 1360 |
+| `perfect_press.jpg` | Black Cumin Seed Oil | 900 x 765 |
+| `cs_card_blackcumin.png` | Black Cumin Seed Oil (cut-out, small images only) | 304 x 304 |
+
+**Group shots**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `hero_activation.jpg` | Perfect Iodine 500 mL and Black Cumin Seed Oil | 2400 x 1074 |
+| `pract_press.jpg` | Black Cumin Seed Oil, Five Seed Blend and Styrian Pumpkin Oil | 2000 x 1125 |
+
+**Five Seed Blend**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `hero_fiveseed.jpg` | Five Seed Blend | 1600 x 1067 |
+
+**Coriander Seed Oil**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `strip_press.jpg` | Coriander Seed Oil, Perfect Press | 895 x 597 |
+
+**Solaris**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `card_solaris.jpg` | Solaris | 1600 x 1360 |
+| `orbit_solaris.jpg` | Solaris | 1200 x 1200 |
+| `cs_card_solaris.png` | Solaris (cut-out, small images only) | 228 x 228 |
+
+**Ease Magnesium**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `card_ease.jpg` | Ease Magnesium | 1600 x 1359 |
+| `orbit_ease.jpg` | Ease Magnesium | 1200 x 1200 |
+| `cs_card_ease.png` | Ease Magnesium (cut-out, small images only) | 228 x 228 |
+
+**Restore**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `card_restore.jpg` | Restore | 1498 x 1273 |
+| `orbit_restore.jpg` | Restore | 1200 x 1200 |
+| `oceans_alive.jpg` | **Shows Restore**, not Oceans Alive, despite the file name | 900 x 765 |
+| `cs_card_restore.png` | Restore (cut-out, small images only) | 228 x 228 |
+
+**Oceans Alive RECHARGE**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `oceans_recharge.jpg` | Oceans Alive RECHARGE | 1600 x 1360 |
+| `cs_oceans_recharge.png` | Oceans Alive RECHARGE (cut-out, small images only) | 304 x 304 |
+
+**Perfect K2D3**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `rail_k2d3.jpg` | Perfect K2D3 | 1200 x 450 |
+
+**Perfect Immune**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `perfect_immune_rail.jpg` | Perfect Immune | 1121 x 590 |
+| `strip_bundles.jpg` | Perfect Immune | 894 x 596 |
+
+**Symptom Tracker and courses**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `split_tracker.jpg` | Symptom Tracker app on phone | 1020 x 1542 |
+| `strip_courses.jpg` | Symptom Tracker app on phone | 1020 x 680 |
+
+**Ian Clark**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `ian_outdoor.jpg` | Portrait of Ian Clark | 1080 x 1350 |
+
+**Scenes and backgrounds (no product)**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `life_forest.jpg` | Forest stream | 1536 x 1024 |
+| `life_micro.jpg` | Microscopic cells | 1536 x 1024 |
+| `life_founder_lab.jpg` | Herbal lab bench, unbranded bottles | 1200 x 800 |
+| `life_morning.jpg` | Man drinking water | 800 x 1200 |
+| `community_blur.jpg` | People, blurred | 736 x 1104 |
+| `footer_florals.jpg` | Dark florals | 736 x 1098 |
+| `particle_sphere_poster.jpg` | Particle sphere graphic | 600 x 600 |
+
+**Logos and icons**
+
+| File | Shows | Pixels |
+|---|---|---|
+| `logo_ink.png` | Activation logo, dark | 1200 x 249 |
+| `logo_bone.png` | Activation logo, light | 1200 x 249 |
+| `a_drop.png` | Logo mark | 240 x 240 |
+| `favicon.png` | Site icon | 64 x 64 |
+
+**Watch out for**
+
+- `hero_forest.jpg` is not on the usable list. It shows a different brand's bottle, waiting for the owner's confirmation. Don't use it.
+- `oceans_alive.jpg` shows Restore. For Oceans Alive, use `oceans_recharge.jpg`.
+- The six `cs_` cut-outs are only 228 or 304 pixels wide. Use them for menu tiles and small marks, never for a large image.
+- Never show a photo larger than its pixel size.
+
+### Live products with no approved photo: use a placeholder
+
+Checked against the live shop on Dec 21, 2026 (13 of 26 products):
+
+- Perfect Uric
+- Perfect Nasal
+- Perfect K2 MK-7
+- Perfect Bliss
+- Amaranth
+- Black Sesame
+- Milk Thistle
+- Fifth Element Salt
+- Ease Deep Soak
+- The Activator
+- Perfect Longevity Bundle
+- Perfect Detox Bundle
+- Perfect Oral Health Bundle
+
+Covered, but only partly:
+
+- **Styrian Pumpkin Oil:** only in a group shot with two other oils (`pract_press.jpg`).
+- **Perfect Iodine 125 mL:** only one 304-pixel cut-out, with the Canadian label.
+- **Perfect Iodine Kit:** only the 500 mL bottle. There is no photo of the full kit.
+- **Solaris 10 mL and 15 mL:** the photos don't clearly show which size.
 
 ## Before you start
 
