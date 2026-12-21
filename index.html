@@ -1,0 +1,1200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>v2 · Perfect Iodine Kit</title>
+<meta name="description" content="Perfect Iodine 500 mL. The #1 Doctor Recommended Iodine. Made in its perfect form with Only 2 Ingredients.">
+<link rel="icon" href="img/favicon.png">
+<link href="assets/fonts/fonts.css" rel="stylesheet">
+<style>
+:root{
+  --green:#0E1B3D; --green-70:rgba(14,27,61,.7); --green-50:rgba(14,27,61,.5); --green-15:rgba(14,27,61,.15); --green-10:rgba(14,27,61,.1); --green-05:rgba(14,27,61,.05);
+  --soft:#14244F;
+  --snow:#FBF9F5; --snow-70:rgba(251,249,245,.7); --snow-20:rgba(251,249,245,.2); --snow-10:rgba(251,249,245,.1);
+  --yw:#F2EEE6; --foam:#ECE6DB; --fg20:#D9D3C7; --fg40:#A8A397; --fg60:#5E5D58;
+  --lime:#E9CDB3; --lemon:#EFE4D6; --glass:rgba(20,36,79,.35); --glass-08:rgba(20,36,79,.08);
+  --r-sm:8px; --r-md:16px; --r-lg:24px; --r-xl:32px;
+  --f:"Inter Tight","Neue Haas Unica",system-ui,-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:"JetBrains Mono","SFMono-Regular",Menlo,monospace;
+  --serif:"Newsreader",Georgia,serif; --gutter:16px; --wrap:1408px;
+}
+@media (min-width:768px){:root{--gutter:24px}}
+@media (min-width:1200px){:root{--gutter:32px}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--snow);color:var(--green);font-family:var(--f);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip;letter-spacing:-.005em}
+h1,h2,h3,h4,p,ul,ol,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(var(--gutter),env(safe-area-inset-left));padding-right:max(var(--gutter),env(safe-area-inset-right))}
+.h-xl{font-size:clamp(36px,5.2vw,64px);font-weight:400;line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
+.h-lg{font-size:clamp(32px,4vw,48px);font-weight:400;line-height:1.06;letter-spacing:-.03em;text-wrap:balance}
+.h-md{font-size:clamp(24px,2.4vw,32px);font-weight:400;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.lede{font-size:clamp(16px,1.3vw,18px);line-height:1.5;color:var(--green)}
+.muted{color:var(--fg60)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.tag{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border:1px solid currentColor;border-radius:999px;font-size:14px;line-height:1;white-space:nowrap}
+.tag.lime{background:var(--lime);border-color:var(--lime);color:var(--green);font-weight:500}
+.tag.solid{background:var(--green);border-color:var(--green);color:var(--snow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 28px;border-radius:999px;background:var(--green);color:var(--snow);text-decoration:none;font-size:16px;font-weight:400;border:1px solid var(--green);transition:opacity .2s ease,background .2s ease;cursor:pointer;text-align:center}
+.btn:hover{opacity:.85}
+.btn.light{background:var(--snow);color:var(--green);border-color:var(--snow)}
+.btn.ghost{background:transparent;color:var(--green);border-color:var(--green)}
+.btn.block{display:flex;width:100%}
+.link{display:inline-flex;align-items:center;gap:8px;font-weight:500;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.link svg{width:14px;height:14px}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.on-dark :focus-visible{outline-color:var(--lime)}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.sec{padding:clamp(56px,8vw,112px) 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* announcement + header */
+.announce{background:var(--lime);color:var(--green);text-align:center;font-size:14px;padding:10px var(--gutter);border-radius:0 0 var(--r-md) var(--r-md)}
+@media (min-width:768px){.announce{border-radius:0;font-size:13px;padding:8px var(--gutter)}}
+.announce a{text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.announce svg{width:14px;height:14px}
+.hdr{position:sticky;top:0;z-index:40;background:rgba(251,249,245,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{font-size:22px;font-weight:500;letter-spacing:-.03em;text-decoration:none;display:inline-flex;align-items:baseline;gap:6px}
+.brand small{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--fg60);font-weight:400}
+.nav{display:none;gap:32px;margin-left:40px;margin-right:auto;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline;text-underline-offset:4px}
+@media (min-width:960px){.nav{display:flex}}
+.hdr .btn{min-height:40px;padding:0 20px;font-size:15px}
+
+/* PDP */
+.pdp{padding:8px 0 clamp(48px,6vw,96px)}
+.pdp-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media (min-width:960px){.pdp-grid{grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:32px;align-items:start}}
+.gal{min-width:0}
+.stage{position:relative;border-radius:var(--r-xl);overflow:hidden;background:var(--foam)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;aspect-ratio:1/1;position:relative}
+.slide img{width:100%;height:100%;object-fit:cover}
+@media (min-width:960px){.slide{aspect-ratio:auto;height:min(78vh,820px)}.slide img{object-fit:contain;background:var(--foam)}.slide.photo img{object-fit:cover}}
+.arw{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--snow-20);background:rgba(14,27,61,.42);color:var(--snow);display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:2}
+.arw:hover{background:rgba(14,27,61,.7)}
+.arw svg{width:18px;height:18px}
+.arw.prev{left:12px}.arw.next{right:12px}
+.count{position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(14,27,61,.55);color:var(--snow);border-radius:999px;padding:4px 12px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.thumbs{display:flex;gap:8px;margin-top:12px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.thumbs::-webkit-scrollbar{display:none}
+.thumb{flex:0 0 auto;width:64px;height:64px;border-radius:var(--r-md);overflow:hidden;border:1.5px solid transparent;padding:0;background:var(--foam);cursor:pointer;opacity:.6;transition:opacity .2s,border-color .2s}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.gal-grid{display:none}
+@media (min-width:960px){.gal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}.gal-grid figure{aspect-ratio:4/3;border-radius:var(--r-xl);overflow:hidden}.gal-grid img{width:100%;height:100%;object-fit:cover}}
+.thumb[aria-current="true"]{border-color:var(--green);opacity:1}
+@media (min-width:960px){.thumb{width:80px;height:80px}}
+
+.buy{min-width:0}
+@media (min-width:960px){.buy{position:sticky;top:80px}}
+.buy-title{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.buy-title h1{font-size:clamp(28px,2.4vw,32px);font-weight:400;letter-spacing:-.025em;line-height:1.1}
+.buy .sub{font-size:20px;font-weight:300;letter-spacing:-.02em;margin-top:6px}
+.stars{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:15px}
+.stars .s{display:inline-flex;gap:2px}
+.stars .s svg{width:17px;height:17px;fill:var(--green)}
+.stars a{text-underline-offset:3px}
+.buy .desc{margin-top:16px;font-size:17px;line-height:1.5}
+.price{display:flex;align-items:center;gap:10px;margin-top:20px;flex-wrap:wrap}
+.price .now{font-size:28px;letter-spacing:-.02em}
+.price s{color:var(--fg60);font-size:18px}
+.opts{display:grid;gap:10px;margin-top:16px;border:0;padding:0}
+.opt{display:block;border:1px solid var(--fg20);border-radius:var(--r-md);padding:14px 16px;cursor:pointer;background:var(--snow);transition:border-color .2s,background .2s}
+.opt:has(input:checked){border-color:var(--green);background:#fff;box-shadow:0 0 0 .5px var(--green)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt-row{display:flex;align-items:center;gap:12px}
+.dot{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--fg40);flex:0 0 auto;display:flex;align-items:center;justify-content:center}
+.opt input:checked + .opt-row .dot{border-color:var(--green)}
+.opt input:checked + .opt-row .dot::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--green)}
+.opt input:focus-visible + .opt-row .dot{outline:2px solid var(--green);outline-offset:2px}
+.opt-name{font-weight:500;font-size:16px;flex:1;min-width:0}
+.opt-price{font-size:16px;text-align:right;white-space:nowrap}
+.opt-price s{color:var(--fg60);font-size:14px;margin-left:4px}
+.opt-perks{display:none;margin:12px 0 0 32px;font-size:14px;line-height:1.4;gap:8px}
+.opt:has(input:checked) .opt-perks{display:grid}
+.opt-perks li{display:flex;gap:8px}
+.opt-perks .ic{width:18px;height:18px;margin-top:1px}
+.buy .cta{margin-top:18px;min-height:52px;font-size:17px}
+.assure{margin-top:12px;text-align:center;font-size:14px;color:var(--fg60)}
+.acc{margin-top:24px;border-top:1px solid var(--fg20)}
+.acc details{border-bottom:1px solid var(--fg20)}
+.acc summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;cursor:pointer;list-style:none;font-weight:500;font-size:16px}
+.acc summary::-webkit-details-marker{display:none}
+.pm{position:relative;width:14px;height:14px;flex:0 0 auto}
+.pm::before,.pm::after{content:"";position:absolute;left:0;top:6.25px;width:14px;height:1.5px;background:currentColor;transition:transform .2s}
+.pm::after{transform:rotate(90deg)}
+details[open] > summary .pm::after{transform:rotate(0)}
+.acc .body{padding:0 0 18px;font-size:15.5px;line-height:1.55;display:grid;gap:10px}
+.bul{display:grid;gap:8px;padding-left:22px}
+.bul li{list-style:disc}
+.bul li::marker{color:var(--green)}
+.kitcard{display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;align-items:center;margin-top:20px;background:var(--yw);border-radius:var(--r-md);padding:14px}
+.kitcard img{width:88px;height:88px;border-radius:var(--r-sm);object-fit:cover}
+.kitcard b{font-weight:500;display:block}
+.kitcard p{font-size:14px;line-height:1.4;margin-top:4px}
+
+/* feel the difference */
+.feel{padding:0 0 clamp(16px,2vw,24px)}
+.feel-box{position:relative;border-radius:var(--r-xl);overflow:hidden;color:var(--snow);min-height:640px;display:flex;flex-direction:column;justify-content:space-between;isolation:isolate}
+.feel-box{background:var(--green)}
+.feel-box > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:-2}
+.feel-box::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,27,61,.92) 0%,rgba(14,27,61,.55) 38%,rgba(14,27,61,.15) 60%,rgba(14,27,61,.55) 100%);z-index:-1}
+@media (min-width:860px){.feel-box > img{left:auto;width:58%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%)}.feel-box::before{background:linear-gradient(180deg,rgba(14,27,61,0) 55%,rgba(14,27,61,.45) 100%)}}
+.feel-head{padding:clamp(28px,4vw,56px)}
+.feel-head .h-xl{max-width:18ch;color:var(--snow)}
+.feel-panel{margin:0 clamp(12px,1.2vw,16px) clamp(12px,1.2vw,16px);background:var(--glass);border:1px solid var(--snow-20);border-radius:var(--r-lg);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);display:grid;grid-auto-flow:column;grid-auto-columns:minmax(78%,1fr);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.feel-panel::-webkit-scrollbar{display:none}
+@media (min-width:860px){.feel-panel{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible}}
+.feel-item{padding:28px 24px;scroll-snap-align:start}
+.feel-item + .feel-item{border-left:1px solid var(--snow-10)}
+.feel-item .ic{width:48px;height:48px;stroke-width:1.2}
+.feel-item h3{font-size:18px;font-weight:500;margin-top:20px;line-height:1.25}
+.feel-item p{font-size:14.5px;line-height:1.45;margin-top:8px;color:rgba(251,249,245,.85)}
+.swipe-hint{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:0 24px 18px;color:var(--snow-70)}
+@media (min-width:860px){.swipe-hint{display:none}}
+
+/* split tiles */
+.split2{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(12px,1.2vw,16px)}
+@media (min-width:860px){.split2{grid-template-columns:minmax(0,.62fr) minmax(0,1fr)}}
+.tile-photo{border-radius:var(--r-xl);overflow:hidden;min-height:360px;position:relative}
+.tile-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile-dark{border-radius:var(--r-xl);background:var(--green);color:var(--snow);padding:clamp(28px,5vw,72px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.tile-dark .big{font-size:clamp(44px,6vw,80px);font-weight:300;letter-spacing:-.04em;line-height:1}
+.tile-dark .big span{display:block;font-size:clamp(15px,1.3vw,17px);letter-spacing:0;font-weight:400;color:var(--snow-70);margin-top:10px;line-height:1.45}
+
+/* timeline */
+.center{text-align:center}
+.center .lede{max-width:40rem;margin:14px auto 0}
+.tl-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;margin-top:clamp(36px,5vw,64px)}
+@media (min-width:960px){.tl-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}}
+.tl{position:relative;padding-left:28px}
+.tl::before{content:"";position:absolute;left:5px;top:10px;bottom:10px;width:1px;background:var(--fg20)}
+.tl-step{position:relative;padding-bottom:32px;transition:opacity .4s ease}
+.tl-step::before{content:"";position:absolute;left:-27px;top:9px;width:11px;height:11px;border-radius:50%;background:var(--fg20);transition:background .3s}
+.tl-step.on::before{background:var(--green)}
+.js .tl-step:not(.on){opacity:.45}
+.tl-step .tag{height:30px;background:var(--foam);border-color:var(--foam);color:var(--green)}
+.tl-step.on .tag{background:var(--green);border-color:var(--green);color:var(--snow)}
+.tl-step ul{display:grid;gap:6px;margin-top:12px;padding-left:20px;font-size:17px}
+.tl-step li{list-style:disc}
+.howto{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;background:var(--yw);border-radius:var(--r-lg);padding:20px}
+.howto .ic{width:40px;height:40px;stroke-width:1.2}
+.howto b{font-weight:500}
+.howto p{font-size:15px;line-height:1.5;margin-top:4px}
+.collage{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px}
+.collage .c1{grid-column:1/-1;aspect-ratio:16/10;border-radius:var(--r-lg);overflow:hidden}
+.collage .c2{aspect-ratio:4/3;border-radius:var(--r-lg);overflow:hidden}
+.collage .c3{aspect-ratio:1/1;border-radius:50%;overflow:hidden;align-self:center;justify-self:center;width:100%;max-width:280px}
+.collage img{width:100%;height:100%;object-fit:cover}
+
+/* formula */
+.formula{background:var(--yw)}
+.f-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:center}
+@media (min-width:960px){.f-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}}
+.halo{position:relative;width:min(100%,460px);aspect-ratio:1/1;margin:0 auto}
+.halo::before{content:"";position:absolute;inset:0;border-radius:50%;border:1px dashed var(--fg40)}
+.halo::after{content:"";position:absolute;inset:-18px;border-radius:50%;border:1px solid var(--fg20)}
+.halo img{position:absolute;inset:8%;width:84%;height:84%;border-radius:50%;object-fit:cover;box-shadow:0 30px 60px -32px rgba(14,27,61,.55)}
+.f-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.f-acc{margin-top:28px;border-top:1px solid var(--fg20)}
+.f-acc details{border-bottom:1px solid var(--fg20)}
+.f-acc summary{display:grid;grid-template-columns:minmax(0,1fr) auto 14px;align-items:center;gap:16px;padding:18px 0;cursor:pointer;list-style:none}
+.f-acc summary::-webkit-details-marker{display:none}
+.f-acc summary b{font-weight:500;font-size:17px}
+.f-acc summary .mono{color:var(--green);font-size:12px;text-align:right}
+.f-acc .body{padding:0 0 18px;font-size:15.5px;max-width:34rem}
+.badges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;margin-top:28px}
+@media (min-width:600px){.badges{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.badge{display:flex;align-items:center;gap:10px;font-size:14px}
+.badge i{width:36px;height:36px;border-radius:50%;border:1px solid var(--green);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.badge .ic{width:18px;height:18px}
+
+/* thyroid + symptoms */
+.th-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+@media (min-width:960px){.th-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}}
+.checks{display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--fg20)}
+@media (min-width:600px){.checks{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}}
+.checks li{display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--fg20);font-size:16px}
+.checks li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);flex:0 0 auto}
+.rail-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-top:clamp(56px,7vw,96px)}
+.rail-nav{display:none;gap:8px}
+@media (min-width:860px){.js .rail-nav{display:flex}}
+.rbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--green);background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--green)}
+.rbtn:hover{background:var(--green);color:var(--snow)}
+.rbtn svg{width:16px;height:16px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:28px calc(-1 * var(--gutter)) 0;padding:0 var(--gutter) 4px;scroll-padding-inline:var(--gutter)}
+.rail::-webkit-scrollbar{display:none}
+.rail > *{flex:0 0 auto;scroll-snap-align:start}
+.sym{width:min(82vw,330px);background:var(--foam);border-radius:var(--r-lg);padding:24px;display:flex;flex-direction:column;gap:14px}
+.sym .mono{color:var(--fg60)}
+.sym h3{font-size:22px;font-weight:400;letter-spacing:-.02em;line-height:1.15}
+.sym ul{display:grid;gap:8px;font-size:15px;line-height:1.4}
+.sym li{display:flex;gap:10px}
+.sym li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green);margin-top:.55em;flex:0 0 auto}
+.sym .note{font-size:14px;color:var(--fg60)}
+.thy-line{margin-top:40px;text-align:center}
+
+/* sound familiar */
+.familiar{background:var(--foam)}
+.fam-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media (min-width:960px){.fam-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:start}}
+.fam-cards{display:grid;gap:12px}
+.fam-card{background:var(--snow);border-radius:var(--r-lg);padding:24px;display:grid;gap:8px}
+.fam-card b{font-weight:500;font-size:18px;line-height:1.3}
+.fam-card p{font-size:15.5px;line-height:1.5}
+
+/* compare */
+.cmp{background:var(--green);color:var(--snow);position:relative;overflow:hidden;isolation:isolate}
+.cmp > img{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(30px) grayscale(.5);opacity:.16;z-index:-1}
+.cmp-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+@media (min-width:960px){.cmp-grid{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:56px;align-items:start}}
+.cmp .h-lg{color:var(--snow)}
+.cmp .lede{color:var(--snow-70);margin-top:16px;max-width:28rem}
+.cmp-card{position:relative;background:var(--glass);border:1px solid var(--snow-20);border-radius:var(--r-xl);overflow:hidden;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.cmp-card::before{content:"";position:absolute;top:0;bottom:0;right:var(--cr);width:var(--cm);background:rgba(251,249,245,.12)}
+.cmp-card{--cm:84px;--cr:30%}
+@media (min-width:600px){.cmp-card{--cm:132px;--cr:28%}}
+.cmp-row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) var(--cm) var(--cr);align-items:center;min-height:84px;border-top:1px solid var(--snow-10)}
+.cmp-row:first-child{border-top:0;min-height:68px}
+.cmp-row > div:first-child{padding:14px 12px 14px 20px}
+.cmp-row b{display:block;font-weight:500;font-size:15.5px}
+.cmp-row small{display:block;font-size:14px;color:var(--snow-70);line-height:1.35;margin-top:2px}
+.cmp-row .mid{display:flex;justify-content:center}
+.cmp-row .mid i{width:14px;height:14px;border-radius:50%;background:var(--snow)}
+.cmp-row .mid .tag{height:26px;font-size:12px;padding:0 10px}
+.cmp-row .oth{padding:12px;text-align:center;font-size:13.5px;line-height:1.35;color:rgba(251,249,245,.82)}
+@media (min-width:600px){.cmp-row > div:first-child{padding:16px 16px 16px 28px}.cmp-row .oth{font-size:14.5px}.cmp-row .mid .tag{font-size:13px}}
+
+/* more benefits */
+.more{background:var(--foam)}
+.more-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+@media (min-width:960px){.more-grid{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:48px;align-items:start}}
+.mcards{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media (min-width:600px){.mcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){.mcards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mcard{background:var(--snow);border-radius:var(--r-lg);padding:24px;display:grid;gap:10px;align-content:start}
+.mcard .ic{width:36px;height:36px;stroke-width:1.2}
+.mcard h3{font-size:18px;font-weight:500;line-height:1.25}
+.mcard p{font-size:15px;line-height:1.45}
+.trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.trust li{display:flex;align-items:center;gap:10px;font-size:14px}
+.trust i{width:36px;height:36px;border-radius:50%;border:1px solid var(--green);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.trust .ic{width:18px;height:18px}
+
+/* halogens */
+.hal-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+@media (min-width:960px){.hal-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}}
+.hal-list{display:grid;gap:0;border-top:1px solid var(--fg20)}
+.hal{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:center;padding:18px 0;border-bottom:1px solid var(--fg20)}
+.el{width:64px;height:64px;border-radius:var(--r-md);border:1px solid var(--green);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:24px;line-height:1;background:var(--yw)}
+.el small{font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+.hal h3{font-size:18px;font-weight:500}
+.hal p{font-size:15px;margin-top:2px}
+.receptor{display:flex;align-items:center;gap:14px;margin-top:24px;background:var(--lemon);border-radius:var(--r-md);padding:16px 18px;font-size:16px}
+.receptor .el{width:48px;height:48px;font-size:20px;background:var(--lime);border-color:var(--lime)}
+
+/* paired cards */
+.pair{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:clamp(28px,4vw,48px)}
+@media (min-width:1000px){.pair{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pcard{display:grid;grid-template-columns:minmax(0,1fr);background:var(--yw);border-radius:var(--r-lg);padding:12px;gap:16px;min-width:0}
+@media (min-width:600px){.pcard{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:stretch}}
+.pcard .pimg{border-radius:var(--r-md);overflow:hidden;aspect-ratio:4/3;min-height:100%}
+@media (min-width:600px){.pcard .pimg{aspect-ratio:auto;min-height:280px}}
+.pcard .pimg img{width:100%;height:100%;object-fit:cover}
+.pcard .pbody{padding:8px 8px 12px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.pcard .mono{color:var(--fg60)}
+.pcard h3{font-size:22px;font-weight:400;letter-spacing:-.02em;line-height:1.15}
+.pcard p{font-size:15px;line-height:1.5}
+.plist{display:grid;border-top:1px solid var(--fg20);margin-top:4px}
+.plist li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--fg20)}
+.plist li:last-child{border-bottom:0}
+.plist .ic{width:28px;height:28px;stroke-width:1.3}
+.plist b{display:block;font-weight:500;font-size:15px}
+.plist small{display:block;font-size:13px;color:var(--fg60)}
+
+/* reviews */
+.rev-top{display:grid;justify-items:center;gap:16px;text-align:center}
+.score{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center}
+.score .n{font-size:56px;font-weight:300;letter-spacing:-.04em;line-height:1}
+.score .s{display:flex;gap:3px}
+.score .s svg{width:22px;height:22px;fill:#e2a93b}
+.score small{display:block;font-size:14px;color:var(--fg60);text-align:left}
+.revs{margin-top:40px;border-top:1px solid var(--fg20)}
+.rev{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:24px 0;border-bottom:1px solid var(--fg20)}
+@media (min-width:860px){.rev{grid-template-columns:200px minmax(0,1fr);gap:32px}}
+.rev .who{font-size:14px;display:flex;flex-direction:column;gap:6px}
+.rev .who .tag{align-self:flex-start;height:24px;font-size:12px}
+.rev .s{display:flex;gap:2px}
+.rev .s svg{width:15px;height:15px;fill:#e2a93b}
+.rev h3{font-size:18px;font-weight:500;margin-top:6px;line-height:1.3}
+.rev p{font-size:16px;line-height:1.55;margin-top:6px;max-width:52rem}
+.js .revs.clamped .rev:nth-child(n+5){display:none}
+.more-btn{display:flex;justify-content:center;margin-top:24px}
+.no-js-hide{display:none}
+.js .no-js-hide{display:flex}
+.blessing{margin-top:32px;background:var(--lemon);border-radius:var(--r-lg);padding:clamp(24px,4vw,40px);display:grid;gap:12px}
+.blessing p{font-size:17px;line-height:1.55;max-width:60rem}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media (min-width:960px){.faq-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:start}}
+.faq .acc{margin-top:0}
+.faq .acc summary{font-size:17px;padding:20px 0}
+.faq .acc .body{font-size:16px}
+.faq .fine{font-size:14px;color:var(--fg60)}
+
+/* closing */
+.close-box{position:relative;border-radius:var(--r-xl);overflow:hidden;background:var(--green);color:var(--snow);display:grid;grid-template-columns:minmax(0,1fr);isolation:isolate}
+@media (min-width:860px){.close-box{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.close-box .ctext{padding:clamp(28px,5vw,72px);display:flex;flex-direction:column;gap:18px;justify-content:center;align-items:flex-start}
+.close-box .h-xl{color:var(--snow)}
+.close-box p{color:var(--snow-70);font-size:17px;max-width:30rem}
+.close-box .cimg{min-height:340px;position:relative}
+.close-box .cimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* footer */
+.foot{background:var(--green);color:var(--snow);margin-top:clamp(48px,6vw,96px);padding:clamp(48px,6vw,80px) 0 calc(40px + env(safe-area-inset-bottom))}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+@media (min-width:960px){.foot-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:64px}}
+.foot .brand{color:var(--snow)}
+.foot .brand small{color:var(--snow-70)}
+.foot .state{font-size:clamp(26px,3vw,40px);font-weight:400;letter-spacing:-.03em;line-height:1.12;margin-top:24px;max-width:22ch}
+.foot .state .chip{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;height:.9em;padding:0 .3em;border:1px solid var(--snow-70);border-radius:.25em;font-family:var(--mono);font-size:.45em;letter-spacing:.05em;margin:0 .1em;transform:translateY(-.08em)}
+.foot-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;font-size:15px}
+.foot-links h4{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:400;color:var(--snow-70);margin-bottom:12px}
+.foot-links li + li{margin-top:8px}
+.foot-links a{text-decoration:none}
+.foot-links a:hover{text-decoration:underline}
+.disc{margin-top:40px;border:1px solid var(--snow-20);border-radius:var(--r-md);padding:16px 18px;font-size:12.5px;line-height:1.6;color:var(--snow-70)}
+
+/* sticky mobile bar */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(251,249,245,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--fg20);padding:10px max(var(--gutter),env(safe-area-inset-left)) calc(10px + env(safe-area-inset-bottom)) max(var(--gutter),env(safe-area-inset-right));display:flex;align-items:center;gap:12px}
+.sticky img{width:44px;height:44px;border-radius:var(--r-sm);object-fit:cover;flex:0 0 auto}
+.sticky .st{flex:1;min-width:0;line-height:1.25}
+.sticky .st b{display:block;font-weight:500;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sticky .st span{font-size:13px;color:var(--fg60)}
+.sticky .btn{min-height:44px;padding:0 20px;font-size:15px;flex:0 0 auto}
+body{padding-bottom:76px}
+@media (min-width:960px){.sticky{display:none}body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.h-xl,.h-lg,.h-md,h1,.big{font-family:var(--serif);font-weight:300;letter-spacing:-.02em}
+.brand img{height:34px;width:auto;display:block;align-self:center}
+footer .brand img,.on-dark .brand img{height:38px}
+
+/* ===== v2 (k) adjustments ===== */
+/* press line (as featured in) */
+.press{background:#FBF9F5;border-top:1px solid rgba(184,103,58,.45);border-bottom:1px solid rgba(184,103,58,.45);padding:22px 0 26px;text-align:center}
+.press .pill{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(184,103,58,.55);border-radius:999px;padding:6px 16px;font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--green)}
+.press .pill i,.press .dia{display:inline-block;width:6px;height:6px;background:var(--copper);transform:rotate(45deg);flex:0 0 auto}
+.press .row{display:flex;align-items:center;justify-content:center;gap:28px;margin-top:18px;flex-wrap:nowrap}
+.press .row img{display:block;width:auto;flex:0 0 auto}
+.press .brk{display:none}
+.press .lg-martha_stewart{height:40.0px}
+.press .lg-well_good{height:35.0px}
+.press .lg-ben_greenfield_life{height:35.0px}
+.press .lg-wellness_mama{height:25.0px}
+.press .lg-mindbodygreen{height:23.3px}
+@media (max-width:767px){.press .row{flex-wrap:wrap;gap:7px 22px;margin-top:16px}.press .dia{display:none}.press .brk{display:block;flex-basis:100%;height:0}
+.press .lg-martha_stewart{height:28.2px}
+.press .lg-well_good{height:24.7px}
+.press .lg-ben_greenfield_life{height:24.7px}
+.press .lg-wellness_mama{height:17.6px}
+.press .lg-mindbodygreen{height:16.5px}}
+
+:root{--copper:#B8673A}
+body{font-size:19px}
+main p:not(.mono):not(.o-note):not(.lab), main li, main summary, main td, main th, main blockquote{font-size:max(19px,1em);line-height:1.55}
+main small{font-size:max(16px,1em)}
+.h-xl{font-size:clamp(42px,6vw,76px)}
+.h-lg{font-size:clamp(36px,4.6vw,58px)}
+.h-md{font-size:clamp(28px,2.8vw,38px)}
+.buy-title h1{font-size:clamp(38px,3.2vw,48px)}
+.buy .sub{font-size:24px}
+.buy .desc{font-size:20px}
+.stars{font-size:18px}.stars .s svg{width:20px;height:20px}
+.mono{font-size:13.5px}
+.sec{padding:clamp(84px,11vw,156px) 0}
+.pdp{padding-bottom:clamp(72px,9vw,128px)}
+.btn{font-size:17px;min-height:54px}
+.hdr .btn{font-size:15px;min-height:44px;white-space:nowrap;padding:0 18px}
+main .trust li{font-size:17px}
+.on-dark .trust li{font-size:18px}
+.announce a{font-size:15px}
+/* gallery: big arrows, edge to edge on phones */
+.arw{width:58px;height:58px;background:rgba(14,27,61,.55);border:1.5px solid rgba(251,249,245,.6);box-shadow:0 8px 24px -8px rgba(14,27,61,.5)}
+.arw svg{width:26px;height:26px;stroke-width:2.2}
+.arw.prev{left:16px}.arw.next{right:16px}
+@media (min-width:960px){.arw{width:72px;height:72px}.arw svg{width:30px;height:30px}.arw.prev{left:22px}.arw.next{right:22px}}
+@media (max-width:959px){.pdp .gal{margin-left:calc(-1*max(var(--gutter),env(safe-area-inset-left)));margin-right:calc(-1*max(var(--gutter),env(safe-area-inset-right)))}.pdp .stage{border-radius:0}.pdp .thumbs{padding:0 var(--gutter)}}
+/* bundle offers */
+.offers{display:grid;gap:14px;margin-top:22px;border:0;padding:0}
+.offers legend{font-family:var(--serif);font-size:26px;font-weight:300;letter-spacing:-.02em;margin-bottom:12px;padding:0}
+.offer{position:relative;display:block;border:1.5px solid var(--fg20);border-radius:var(--r-md);padding:18px 18px 16px;cursor:pointer;background:#fff;transition:border-color .2s,box-shadow .2s}
+.offer:has(input:checked){border-color:var(--green);box-shadow:0 0 0 1.5px var(--green),0 18px 40px -24px rgba(14,27,61,.45)}
+.offer input{position:absolute;opacity:0;pointer-events:none}
+.o-top{display:flex;align-items:flex-start;gap:14px}
+.o-top .dot{flex:0 0 auto;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--fg40);display:flex;align-items:center;justify-content:center;margin-top:3px}
+.offer input:checked + .o-top .dot{border-color:var(--green)}
+.offer input:checked + .o-top .dot::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--green)}
+.offer input:focus-visible + .o-top .dot{outline:2px solid var(--green);outline-offset:2px}
+.o-name{flex:1;min-width:0;font-size:22px;font-weight:500;line-height:1.2;letter-spacing:-.01em}
+.o-name small{display:block;font-size:17px;font-weight:400;color:var(--fg60);margin-top:4px;letter-spacing:0}
+.o-price{text-align:right;white-space:nowrap;font-size:26px;line-height:1.1;letter-spacing:-.02em}
+.o-price s{display:block;color:var(--fg60);font-size:17px;margin-top:4px}
+.o-tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0 38px}
+.o-save{background:var(--green);color:var(--snow);border-radius:999px;padding:6px 14px;font-size:16px;font-weight:500}
+.o-ship,.o-year{border:1px solid var(--fg20);border-radius:999px;padding:5px 13px;font-size:15.5px;background:var(--yw)}
+.o-year{border-color:var(--copper);color:var(--copper);background:#fff}
+.o-flag{position:absolute;top:-13px;right:18px;background:var(--copper);color:#fff;font-family:var(--mono);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.offer-perks{display:grid;gap:8px;margin:16px 0 0;font-size:17px}
+.offer-perks li{display:flex;gap:10px;align-items:flex-start}
+.offer-perks .ic{width:20px;height:20px;margin-top:3px;flex:0 0 auto}
+.buy .cta{margin-top:20px;min-height:66px;font-size:19px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;background:var(--copper)}
+.buy .cta:hover{background:#9f562f}
+.ship-line{margin-top:12px;text-align:center;font-size:17px}
+.ship-line b{font-weight:600}
+.subline{margin-top:10px;text-align:center;font-size:16px;color:var(--fg60)}
+.subline a{color:var(--green);text-underline-offset:3px}
+.o-note{margin-top:10px;font-size:15px;line-height:1.45;color:var(--fg60);text-align:center}
+.gbadge{display:flex;align-items:center;gap:16px;margin-top:20px;padding:16px 18px;border-radius:var(--r-md);background:var(--yw);border:1px solid var(--fg20)}
+.gbadge .seal{width:84px;height:84px;flex:0 0 auto}
+.gbadge p{font-size:18px;line-height:1.4}
+.gbadge b{font-weight:600;display:block;font-size:19px}
+/* seal */
+.seal{display:block}
+.seal .ring{fill:var(--green)}
+.seal .inner{fill:none;stroke:var(--lime);stroke-width:1.5}
+.seal text{fill:var(--snow);font-family:var(--mono);letter-spacing:.18em}
+.seal .num{font-family:var(--serif);font-weight:300;letter-spacing:-.02em;fill:var(--snow)}
+/* proof strip */
+.proof{padding:clamp(56px,7vw,96px) 0;background:#fff;border-top:1px solid var(--fg20);border-bottom:1px solid var(--fg20)}
+.proof-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;list-style:none;padding:0;margin:0}
+@media (min-width:860px){.proof-row{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.proof-row li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.proof-row b{font-family:var(--serif);font-weight:300;font-size:clamp(30px,3vw,40px);letter-spacing:-.02em;line-height:1.05}
+.proof-row span{font-size:17px;color:var(--fg60)}
+.proof-row .st{color:var(--copper);font-size:18px;letter-spacing:2px}
+.quotes{display:grid;gap:18px;margin-top:clamp(44px,5vw,68px)}
+@media (min-width:860px){.quotes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.quote{background:var(--snow);border:1px solid var(--fg20);border-radius:var(--r-lg);padding:28px 26px}
+.quote .st{color:var(--copper);letter-spacing:3px;font-size:18px}
+.quote h3{font-family:var(--serif);font-weight:300;font-size:28px;line-height:1.12;letter-spacing:-.02em;margin:12px 0 10px}
+.quote p{color:var(--green)}
+.quotes-more{text-align:center;margin-top:26px}
+/* guarantee band */
+.guar{background:var(--green);color:var(--snow)}
+.guar-grid{display:grid;gap:36px;align-items:center;justify-items:center;text-align:center}
+@media (min-width:860px){.guar-grid{grid-template-columns:auto minmax(0,1fr);justify-items:start;text-align:left;gap:64px}}
+.guar .seal{width:clamp(200px,24vw,280px);height:auto}
+.guar .mono{color:var(--lime)}
+.guar h2{color:var(--snow);margin-top:14px;max-width:20ch}
+.guar .trust{margin-top:30px}
+.guar .trust li{font-size:18px;color:var(--snow)}
+.guar .trust i{color:var(--lime)}
+.guar .btn{margin-top:34px;background:var(--copper);color:#fff;min-height:62px;padding:0 34px;font-weight:600;letter-spacing:.03em;text-transform:uppercase}
+.sticky .btn{background:var(--copper);color:#fff;font-weight:600}
+
+/* Dec 21: Key Benefits full width on the background photo */
+.feel{padding:0}
+.feel > .wrap{max-width:none;padding-left:0;padding-right:0}
+.feel-box{border-radius:0;min-height:680px;padding:0 max(var(--gutter),calc((100% - var(--wrap)) / 2 + var(--gutter)))}
+.feel-box > img{left:0;width:100%;-webkit-mask-image:none;mask-image:none;object-position:70% 35%}
+.feel-box::before{background:linear-gradient(90deg,rgba(14,27,61,.78) 0%,rgba(14,27,61,.45) 42%,rgba(14,27,61,.08) 70%),linear-gradient(180deg,rgba(14,27,61,.35) 0%,rgba(14,27,61,0) 35%,rgba(14,27,61,.55) 100%)}
+.feel-head{padding:clamp(48px,6vw,88px) 0 32px}
+.feel-panel{margin:0 0 clamp(28px,3vw,48px)}
+.feel .swipe-hint{margin:0 0 20px!important}
+@media (max-width:767px){
+ .feel-box{min-height:0;padding:0}
+ .feel-box > img{object-position:62% 30%}
+ .feel-box::before{background:linear-gradient(180deg,rgba(14,27,61,.82) 0%,rgba(14,27,61,.45) 40%,rgba(14,27,61,.2) 62%,rgba(14,27,61,.65) 100%)}
+ .feel-head{padding:40px var(--gutter) 200px}
+ .feel-panel{margin:0 var(--gutter) 14px}
+ .feel .swipe-hint{margin:0 var(--gutter) 22px!important}
+}
+/* Dec 21: frosted "glazed gradient" glass from the activation-home /c page */
+:root{
+ --gl-sheen:linear-gradient(135deg,rgba(255,255,255,.24) 0%,rgba(255,255,255,.08) 28%,rgba(255,255,255,0) 52%);
+ --gl-dark:linear-gradient(135deg,rgba(150,160,166,.30) 0%,rgba(52,98,86,.50) 52%,rgba(14,27,61,.80) 100%);
+ --gl-dark-solid:linear-gradient(135deg,#55626B 0%,#2B5A50 52%,#0E1B3D 100%);
+ --gl-light:linear-gradient(135deg,rgba(255,255,255,.80) 0%,rgba(236,238,238,.66) 45%,rgba(214,228,222,.62) 100%);
+ --gl-edge:rgba(255,255,255,.22);
+ --gl-blur:blur(18px) saturate(165%);
+ --gl-shadow:inset 0 1px 0 rgba(255,255,255,.30),inset 0 0 0 1px rgba(255,255,255,.04),0 24px 60px -24px rgba(9,17,40,.55);
+}
+.hdr{transition:background .3s,box-shadow .3s}
+.hdr.solid{background:var(--gl-light);-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);box-shadow:inset 0 -1px 0 rgba(255,255,255,.6),0 10px 30px -18px rgba(14,27,61,.35)}
+.sticky{background:linear-gradient(135deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 40%),linear-gradient(135deg,rgba(72,86,94,.86) 0%,rgba(36,80,70,.88) 45%,rgba(14,27,61,.92) 100%);-webkit-backdrop-filter:var(--gl-blur);backdrop-filter:var(--gl-blur);border-top:1px solid rgba(255,255,255,.30);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 -12px 30px -18px rgba(9,17,40,.5);color:var(--snow)}
+.sticky .st span{color:rgba(251,249,245,.78)}
+.feel-panel,.cmp-card{background:var(--gl-sheen),var(--gl-dark);-webkit-backdrop-filter:var(--gl-blur);backdrop-filter:var(--gl-blur);border:1px solid var(--gl-edge);box-shadow:var(--gl-shadow)}
+.tile-dark,.close-box{background:var(--gl-sheen),var(--gl-dark-solid);box-shadow:var(--gl-shadow)}
+.guar .trust li{padding:10px 14px;border-radius:14px;background:var(--gl-sheen),rgba(255,255,255,.06);border:1px solid var(--gl-edge)}
+.buy{padding:clamp(20px,2vw,28px);border-radius:var(--r-xl);background:var(--gl-light);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border:1px solid rgba(255,255,255,.85);box-shadow:inset 0 1px 0 #fff,0 24px 60px -36px rgba(14,27,61,.45)}
+.gbadge,.quote,.mcard{background:var(--gl-light);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border:1px solid rgba(255,255,255,.85);box-shadow:inset 0 1px 0 #fff,0 18px 40px -30px rgba(14,27,61,.4)}
+@supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+ .feel-panel,.cmp-card,.sticky{background:var(--gl-sheen),var(--gl-dark-solid)}
+ .hdr.solid,.buy,.gbadge,.quote,.mcard{background:#F3F5F3}
+}
+
+/* Dec 21: palette toward the home /c page (navy top bar, deep sections, cooler mist instead of cream) */
+:root{--yw:#EEF0EC;--foam:#E4E9E5}
+.announce{background:var(--green);color:#F2EEE6}
+.announce b{font-weight:600;color:var(--lime)}
+.announce{border-radius:0}
+.announce a{display:inline}
+.announce svg{display:inline-block;vertical-align:-2px;margin-left:4px}
+.familiar{background:radial-gradient(120% 90% at 85% 0%,rgba(43,90,80,.55) 0%,rgba(14,27,61,0) 60%),var(--green);color:var(--snow)}
+.more{background:radial-gradient(110% 100% at 0% 0%,rgba(85,98,107,.45) 0%,rgba(85,98,107,0) 55%),linear-gradient(135deg,#2B5A50 0%,#173A47 48%,#0E1B3D 100%);color:var(--snow)}
+.familiar .muted,.more .muted{color:rgba(251,249,245,.66)}
+.fam-card,.more .mcard{background:var(--gl-sheen),rgba(255,255,255,.07);-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid var(--gl-edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 24px 60px -30px rgba(9,17,40,.6);color:var(--snow)}
+.fam-card p,.more .mcard p{color:rgba(251,249,245,.84)}
+.more .mcard .ic{color:var(--lime)}
+.more .trust li{color:var(--snow)}
+.more .trust i{border-color:rgba(251,249,245,.45);color:var(--lime)}
+.familiar :focus-visible,.more :focus-visible{outline-color:var(--lime)}
+
+/* Dec 21: light-background gap between the dark Key Benefits band and the photo tiles below it */
+.feel{padding-bottom:clamp(40px,4.5vw,64px)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.8l7.1-.7z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 48 48"><path d="M27 4 12 27h11l-3 17 16-24H25l2-16z"/></symbol>
+  <symbol id="i-meta" viewBox="0 0 48 48"><circle cx="24" cy="25" r="16"/><path d="M24 15v10l7 4M11 8l4 4M37 8l-4 4"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 48 48"><path d="M20 8a6 6 0 0 0-6 6 6 6 0 0 0-5 10 6 6 0 0 0 5 10 6 6 0 0 0 10 3V12a5 5 0 0 0-4-4z"/><path d="M28 8a6 6 0 0 1 6 6 6 6 0 0 1 5 10 6 6 0 0 1-5 10 6 6 0 0 1-10 3"/><path d="M24 18h-5M24 29h-6M29 23h5"/></symbol>
+  <symbol id="i-glow" viewBox="0 0 48 48"><path d="M22 5c1.6 9 4.5 12 13.5 13.5C26.5 20 23.6 23 22 32c-1.6-9-4.5-12-13.5-13.5C17.5 17 20.4 14 22 5z"/><path d="M36 30c.8 4 2.2 5.4 6 6-3.8.6-5.2 2-6 6-.8-4-2.2-5.4-6-6 3.8-.6 5.2-2 6-6z"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 48 48"><path d="M24 5C16 16 11 23 11 30a13 13 0 0 0 26 0c0-7-5-14-13-25z"/><path d="M18 31a6 6 0 0 0 6 6"/></symbol>
+  <symbol id="i-atom" viewBox="0 0 48 48"><circle cx="24" cy="24" r="3"/><ellipse cx="24" cy="24" rx="18" ry="7.5"/><ellipse cx="24" cy="24" rx="18" ry="7.5" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="18" ry="7.5" transform="rotate(-60 24 24)"/></symbol>
+  <symbol id="i-bottle" viewBox="0 0 48 48"><path d="M19 4h10v6l4 5v27a3 3 0 0 1-3 3H18a3 3 0 0 1-3-3V15l4-5z"/><path d="M15 22h18M15 35h18"/></symbol>
+  <symbol id="i-body" viewBox="0 0 48 48"><circle cx="24" cy="9" r="4"/><path d="M14 18h20M24 18v13M24 31l-6 12M24 31l6 12M14 18l-3 11M34 18l3 11"/></symbol>
+  <symbol id="i-no" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M6.5 6.5l11 11"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-kit" viewBox="0 0 48 48"><rect x="7" y="15" width="34" height="26" rx="3"/><path d="M18 15v-5h12v5M7 24h34"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 48 48"><rect x="7" y="10" width="34" height="31" rx="3"/><path d="M7 19h34M16 5v8M32 5v8"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 48 48"><path d="M12 12h24l-3 30H15z"/><path d="M13.5 23h21"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 48 48"><path d="M24 4 9 10v12c0 10 7 17 15 21 8-4 15-11 15-21V10z"/><path d="M17 24l5 5 9-9"/></symbol>
+  <symbol id="i-pipette" viewBox="0 0 48 48"><path d="M30 6l12 12-4 4-12-12z"/><path d="M28 14 10 32l-2 8 8-2 18-18"/><path d="M8 40l-3 3"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 48 48"><path d="M8 40C8 20 20 8 40 8c0 20-12 32-32 32z"/><path d="M8 40 26 22"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 48 48"><path d="M24 40S7 30 7 18a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 12-17 22-17 22z"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 48 48"><path d="M38 30A16 16 0 0 1 18 10a16 16 0 1 0 20 20z"/></symbol>
+  <symbol id="i-balance" viewBox="0 0 48 48"><path d="M24 6v36M12 42h24M8 14h32"/><path d="M8 14l-5 12a5 5 0 0 0 10 0zM40 14l-5 12a5 5 0 0 0 10 0z"/></symbol>
+  <symbol id="i-temp" viewBox="0 0 48 48"><path d="M20 8a4 4 0 0 1 8 0v20a8 8 0 1 1-8 0z"/><path d="M24 22v12"/></symbol>
+  <symbol id="i-run" viewBox="0 0 48 48"><circle cx="30" cy="8" r="4"/><path d="M14 22l8-6 8 4 4 8M22 16l-4 12 8 6-2 10M18 28l-8 4"/></symbol>
+  <symbol id="i-gut" viewBox="0 0 48 48"><path d="M16 6v8c0 4 4 4 8 4h4c5 0 8 3 8 8s-3 8-8 8h-8c-4 0-6 2-6 5v3"/><path d="M28 18c-3 0-5 2-5 4s2 4 5 4"/></symbol>
+  <symbol id="i-leaf2" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 19 5c0 9-5 14-14 14zM5 19l7-7"/></symbol>
+  <symbol id="i-family" viewBox="0 0 24 24"><circle cx="8" cy="7" r="2.5"/><circle cx="16" cy="7" r="2.5"/><path d="M3 19c0-4 2-7 5-7s5 3 5 7M11 19c0-4 2-7 5-7s5 3 5 7"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+  <symbol id="i-lab" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.5 15h9"/></symbol>
+</svg>
+
+<div class="announce"><a href="#offers"><b>Free shipping on orders $99+</b> · 60-day guarantee on your first bottle <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Activation, back to top"><img src="img/logo_ink.png" alt="Activation"> <small>Perfect Iodine</small></a>
+    <nav class="nav" aria-label="Page sections">
+      <a href="#benefits">Benefits</a><a href="#formula">Formula</a><a href="#compare">Compare</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn" href="https://activationproducts.com/perfect-iodine-kit">Get the Kit</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- v2: press line -->
+<section class="press" aria-label="As featured in">
+  <div class="wrap">
+    <span class="pill"><i aria-hidden="true"></i>As featured in<i aria-hidden="true"></i></span>
+    <div class="row">
+      <img class="lg-martha_stewart" src="img/press/martha_stewart.png" alt="Martha Stewart" width="205" height="96">
+      <span class="dia" aria-hidden="true"></span>
+      <img class="lg-well_good" src="img/press/well_good.png" alt="Well+Good" width="276" height="84">
+      <span class="dia" aria-hidden="true"></span>
+      <img class="lg-ben_greenfield_life" src="img/press/ben_greenfield_life.png" alt="Ben Greenfield Life" width="320" height="84">
+      <span class="dia" aria-hidden="true"></span>
+      <span class="brk" aria-hidden="true"></span>
+      <img class="lg-wellness_mama" src="img/press/wellness_mama.png" alt="Wellness Mama" width="332" height="60">
+      <span class="dia" aria-hidden="true"></span>
+      <img class="lg-mindbodygreen" src="img/press/mindbodygreen.png" alt="mindbodygreen" width="278" height="56">
+    </div>
+  </div>
+</section>
+
+<!-- PDP -->
+<section class="pdp" aria-label="Perfect Iodine Kit">
+  <div class="wrap pdp-grid">
+    <div class="gal" data-gallery>
+      <div class="stage">
+        <div class="track" tabindex="0" aria-roledescription="carousel" aria-label="Perfect Iodine photos, 7 slides">
+          <div class="slide photo" role="group" aria-roledescription="slide" aria-label="1 of 7"><img src="img/iodine_rocks.jpg" alt="Perfect Iodine 500 mL amber glass bottle on cream linen beside a glass of water" fetchpriority="high"></div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 7"><img src="img/card_fountain.jpg" alt="The Fountain Of Youth. Perfect Iodine 500 mL, #1 Doctor Recommended. Only 2 Ingredients: purified water and iodine in amber glass"></div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 7"><img src="img/card_benefits.jpg" alt="Key Benefits: more energy for what matters, metabolism working for you, better brain function, glowing skin, fuller hair, stronger nails"></div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 7"><img src="img/card_ingredients.jpg" alt="Only 2 Ingredients: purified water and iodine, preserved in amber glass, 100% body compatible"></div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 7"><img src="img/card_compare.jpg" alt="Why Perfect Iodine beats iodized salt: comparison of form, ingredients, sodium, water and salt intake"></div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="6 of 7"><img src="img/card_review.jpg" alt="How people feel after being on iodine for 6 months: I Finally Feel Like Myself Again!"></div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="7 of 7"><img src="img/card_buy.jpg" alt="Choose how you buy: subscribe and save 20% for $79.20 or one-time purchase for $99"></div>
+        </div>
+        <button class="arw prev" type="button" aria-label="Previous photo"><svg class="ic" aria-hidden="true"><use href="#i-left"/></svg></button>
+        <button class="arw next" type="button" aria-label="Next photo"><svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></button>
+        <span class="count" aria-live="polite"><span data-cur>1</span> / 7</span>
+      </div>
+      <div class="thumbs" role="group" aria-label="Choose a photo">
+        <button class="thumb" type="button" aria-current="true" aria-label="Photo 1, bottle on linen"><img src="img/iodine_rocks.jpg" alt=""></button>
+        <button class="thumb" type="button" aria-current="false" aria-label="Photo 2, The Fountain Of Youth"><img src="img/card_fountain.jpg" alt=""></button>
+        <button class="thumb" type="button" aria-current="false" aria-label="Photo 3, Key Benefits"><img src="img/card_benefits.jpg" alt=""></button>
+        <button class="thumb" type="button" aria-current="false" aria-label="Photo 4, Only 2 Ingredients"><img src="img/card_ingredients.jpg" alt=""></button>
+        <button class="thumb" type="button" aria-current="false" aria-label="Photo 5, Comparison"><img src="img/card_compare.jpg" alt=""></button>
+        <button class="thumb" type="button" aria-current="false" aria-label="Photo 6, How people feel"><img src="img/card_review.jpg" alt=""></button>
+        <button class="thumb" type="button" aria-current="false" aria-label="Photo 7, Choose how you buy"><img src="img/card_buy.jpg" alt=""></button>
+      </div>
+      <div class="gal-grid">
+        <figure><img src="img/iodine_driftwood.jpg" alt="Perfect Iodine bottle resting on weathered wood in warm light" loading="lazy"></figure>
+        <figure><img src="img/iodine_teal.jpg" alt="Perfect Iodine bottle on wet rocks by a marsh" loading="lazy"></figure>
+        <figure><img src="img/iodine_leaf.jpg" alt="Perfect Iodine bottle on grey granite rocks" loading="lazy"></figure>
+        <figure><img src="img/iodine_forest.jpg" alt="Perfect Iodine bottle in a golden-hour wildflower meadow" loading="lazy"></figure>
+      </div>
+    </div>
+
+    <div class="buy">
+      <div class="buy-title"><span class="tag">500 mL</span><h1>Perfect Iodine</h1></div>
+      <p class="sub">The Fountain Of Youth.</p>
+      <div class="stars"><span class="s" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><a href="#reviews">4.64 · 222 verified ratings</a></div>
+      <p class="desc"><b style="font-weight:500">The #1 Doctor Recommended Iodine.</b> Made in its perfect form with Only 2 Ingredients. Purified Water and Iodine Preserved in Amber Glass. 100% Body Compatible &amp; Recommended for combating iodine deficiency.</p>
+
+      <div class="price"><span class="now" data-now>$198</span><s data-was>$297</s><span class="tag lime" data-save>You save $99</span></div>
+
+      <fieldset class="offers" id="offers">
+        <legend>Choose your supply</legend>
+        <label class="offer">
+          <input type="radio" name="offer" value="1" data-now="$99" data-was="" data-save="" data-cta="Get Perfect Iodine · $99" data-sticky="1 bottle · $99" data-stbtn="Get it">
+          <span class="o-top"><span class="dot"></span><span class="o-name">Buy 1<small>1 bottle</small></span><span class="o-price">$99</span></span>
+          <span class="o-tags"><span class="o-ship">Free shipping</span></span>
+        </label>
+        <label class="offer">
+          <input type="radio" name="offer" value="3" data-now="$198" data-was="$297" data-save="You save $99" data-cta="Claim your discount — Save $99" data-sticky="3 bottles · $198 · You save $99" data-stbtn="Save $99" checked>
+          <span class="o-top"><span class="dot"></span><span class="o-name">Buy 2, Get 1 Free<small>3 bottles · $66 per bottle</small></span><span class="o-price">$198<s>$297</s></span></span>
+          <span class="o-tags"><span class="o-save">You save $99</span><span class="o-ship">Free shipping</span></span>
+        </label>
+        <label class="offer">
+          <span class="o-flag">Best value</span>
+          <input type="radio" name="offer" value="6" data-now="$297" data-was="$594" data-save="You save $297" data-cta="Claim your discount — Save $297" data-sticky="6 bottles · $297 · You save $297" data-stbtn="Save $297">
+          <span class="o-top"><span class="dot"></span><span class="o-name">Buy 3, Get 3 Free<small>6 bottles · $49.50 per bottle</small></span><span class="o-price">$297<s>$594</s></span></span>
+          <span class="o-tags"><span class="o-save">You save $297</span><span class="o-ship">Free shipping</span><span class="o-year">A year&rsquo;s supply*</span></span>
+        </label>
+      </fieldset>
+
+      <ul class="offer-perks">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Perfect Iodine 500 mL + sprayer, pipette &amp; measuring cup</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>About 166 servings of 3 mL per bottle</li>
+      </ul>
+
+      <a class="btn block cta" href="https://activationproducts.com/perfect-iodine-kit" data-cta>Claim your discount — Save $99</a>
+      <p class="ship-line"><b>Free shipping on orders $99+</b> · Secure Shopify checkout</p>
+      <p class="subline">Prefer a subscription? <a href="https://activationproducts.com/perfect-iodine-kit">Subscribe &amp; save 20%</a>: $79.20 instead of $99.</p>
+      <p class="o-note">*Based on 3 mL daily use. Follow your doctor&rsquo;s recommendations.</p>
+
+      <div class="gbadge"><svg class="seal" viewBox="0 0 200 200" role="img" aria-label="60-day guarantee"><defs><path id="sealA" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><circle class="ring" cx="100" cy="100" r="98"/><circle class="inner" cx="100" cy="100" r="58"/><text font-size="13.5"><textPath href="#sealA" startOffset="0">60-DAY GUARANTEE · NO RETURN NEEDED · 60-DAY GUARANTEE ·</textPath></text><text class="num" x="100" y="112" text-anchor="middle" font-size="58">60</text><text x="100" y="136" text-anchor="middle" font-size="12">DAYS</text></svg><p><b>60-Day Guarantee</b>60-day guarantee on your first bottle, no return needed.</p></div>
+
+      <div class="acc">
+        <details open>
+          <summary>Key Benefits <span class="pm" aria-hidden="true"></span></summary>
+          <div class="body">
+            <ul class="bul">
+              <li>More Energy for What Matters.</li>
+              <li>Metabolism Working For You Not Against You.</li>
+              <li>Better Brain Function.</li>
+              <li>Glowing Skin. Fuller Hair. Stronger Nails.</li>
+            </ul>
+            <a class="link" href="#compare">Why Perfect Iodine beats iodized salt <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </details>
+        <details>
+          <summary>What Is It? <span class="pm" aria-hidden="true"></span></summary>
+          <div class="body"><p>Just two ingredients: USP-grade molecular iodine (I2) and water, at 300 parts per million. No kelp, no alcohol, no glycerin, no capsules. Bottled in amber glass, it keeps for three years sealed.</p></div>
+        </details>
+        <details>
+          <summary>Who is it for? <span class="pm" aria-hidden="true"></span></summary>
+          <div class="body"><p>For anyone feeling tired, cold or foggy who wants a simple, gentle daily source of iodine. A great fit if you&rsquo;ve swapped iodized salt for sea or Himalayan salt, rarely eat seaweed, or tried iodine before and didn&rsquo;t love the burn or metallic taste.</p><p class="muted">Have a thyroid condition, take medication, or are pregnant or breastfeeding? Talk to your practitioner first.</p></div>
+        </details>
+        <details>
+          <summary>How To Use It <span class="pm" aria-hidden="true"></span></summary>
+          <div class="body"><p>Once a day, first thing in the morning. Add one pipette (3 mL in the US) to half a glass of plain water and drink it right away.</p><p>Wait about 20 minutes before food, coffee, other supplements or medication.</p><p>New to iodine? Start low. It&rsquo;s a liquid, so measure in mL, or mix it 50/50 with water in the spray bottle and take 5 sprays to the back of the throat.</p></div>
+        </details>
+      </div>
+
+      <div class="kitcard">
+        <img src="img/iodine_rocks.jpg" alt="" loading="lazy">
+        <div><b>Perfect Iodine Kit · 500 mL</b><p>Perfect Iodine 500 mL + sprayer, pipette &amp; measuring cup. About 166 servings of 3 mL per bottle.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- v2: social proof -->
+<section class="proof" aria-label="Why people trust Activation">
+  <div class="wrap">
+    <ul class="proof-row">
+      <li><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><b>4.64</b><span>222 verified ratings</span></li>
+      <li><b>215,000+</b><span>Trusted by customers</span></li>
+      <li><b>2007</b><span>Family Owned Since 2007</span></li>
+      <li><b>Ontario</b><span>Made in-house in Ontario, Canada</span></li>
+      <li><b>Health Canada</b><span>Licensed</span></li>
+      <li><b>GMP</b><span>Certified</span></li>
+    </ul>
+    <div class="quotes">
+      <article class="quote"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p class="mono muted" style="margin-top:10px">Six months in</p><h3>I Finally Feel Like Myself Again!</h3><p>For years, I felt like I was slowly losing the woman I used to be. I was tired, frustrated, and honestly starting to feel old. Now I finally feel like ME again, and I can&rsquo;t tell you how amazing that feels!</p></article>
+      <article class="quote"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p class="mono muted" style="margin-top:10px">Six months in</p><h3>I Have My Energy and Excitement for Life Back!</h3><p>I&rsquo;m not just dragging myself through each day anymore. I wake up feeling refreshed, excited, and ready to take on the day. I actually WANT to do things again!</p></article>
+      <article class="quote"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p class="mono muted" style="margin-top:10px">Six months in</p><h3>I Feel Beautiful and Confident Again!</h3><p>My hair is looking and feeling healthier, my nails are stronger, and I&rsquo;m finally starting to recognize the woman looking back at me in the mirror. I didn&rsquo;t realize how much my confidence had suffered until I started getting it back!</p></article>
+    </div>
+    <p class="quotes-more"><a class="btn" href="#reviews">Read all reviews</a></p>
+  </div>
+</section>
+
+<!-- v2: guarantee -->
+<section class="sec guar on-dark" id="guarantee" aria-labelledby="guarantee-h">
+  <div class="wrap guar-grid">
+    <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="60-day guarantee"><defs><path id="sealguarantee" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><circle class="ring" cx="100" cy="100" r="98"/><circle class="inner" cx="100" cy="100" r="58"/><text font-size="13.5"><textPath href="#sealguarantee" startOffset="0">60-DAY GUARANTEE · NO RETURN NEEDED · 60-DAY GUARANTEE ·</textPath></text><text class="num" x="100" y="112" text-anchor="middle" font-size="58">60</text><text x="100" y="136" text-anchor="middle" font-size="12">DAYS</text></svg>
+    <div>
+      <p class="mono">60-Day Guarantee</p>
+      <h2 class="h-lg" id="guarantee-h">60-day guarantee on your first bottle, no return needed.</h2>
+      <ul class="trust">
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></i>60-Day Guarantee</li>
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg></i>Health Canada Licensed</li>
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-lab"/></svg></i>GMP Certified</li>
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-family"/></svg></i>Family Owned Since 2007</li>
+      </ul>
+      <a class="btn" href="#offers">Claim your discount</a>
+    </div>
+  </div>
+</section>
+
+<!-- Benefits over video-style photo -->
+<section class="feel" id="benefits" aria-labelledby="feel-h">
+  <div class="wrap">
+    <div class="feel-box on-dark">
+      <img src="img/iodine_forest.jpg" alt="" loading="lazy">
+      <div class="feel-head">
+        <p class="mono" style="color:var(--lime)">Key Benefits</p>
+        <h2 class="h-xl" id="feel-h" style="margin-top:14px">Essential Support for Energy Production, Brain Function, &amp; Weight Regulation.</h2>
+      </div>
+      <div>
+        <div class="feel-panel">
+          <div class="feel-item"><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg><h3>More Energy for What Matters.</h3><p>Motivation To Exercise &amp; Care For Yourself. Enjoy Your Evenings Again. Energy to Cuddle, Laugh, &amp; Be Intimate.</p></div>
+          <div class="feel-item"><svg class="ic" aria-hidden="true"><use href="#i-meta"/></svg><h3>Metabolism Working For You Not Against You.</h3><p>Stop Feeling Like You Gain Weight Just by Looking at Food. Look in the Mirror &amp; Love What You See. Feel Beautiful, Sexy &amp; Confident Again.</p></div>
+          <div class="feel-item"><svg class="ic" aria-hidden="true"><use href="#i-brain"/></svg><h3>Better Brain Function.</h3><p>Feel Smart, Capable, &amp; Confident in Your Mind Again. Think Clearly Without Your Mind Working Against You. Escape The Thick Brain Fog &amp; Remember The Little Things.</p></div>
+          <div class="feel-item"><svg class="ic" aria-hidden="true"><use href="#i-glow"/></svg><h3>Glowing Skin. Fuller Hair. Stronger Nails.</h3><p>Radiant, Youthful-Looking Skin. Thicker, Fuller, Healthier-Looking Hair. Stronger, Healthier Nails.</p></div>
+        </div>
+        <p class="swipe-hint" style="margin:0 16px">Swipe to explore &rarr;</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Deficiency split tiles -->
+<section aria-labelledby="def-h">
+  <div class="wrap split2">
+    <div class="tile-photo"><img src="img/iodine_leaf.jpg" alt="Perfect Iodine bottle on mossy rock beside a stream" loading="lazy"></div>
+    <div class="tile-dark on-dark">
+      <p class="mono" style="color:var(--lime)">Iodine Deficiency</p>
+      <h2 class="h-lg" id="def-h" style="color:var(--snow)">We Stopped Getting iodine &amp; Nobody Told Us.</h2>
+      <p class="big">5 Billion<span>It&rsquo;s been estimated that over 5 Billion people Worldwide are deficient in Iodine. (Over 68% of the world's population) Your body needs iodine in every cell, but almost nothing you eat or drink still delivers it.</span></p>
+      <a class="link" href="#symptoms" style="color:var(--snow)">The Symptoms of Iodine Deficiency <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- Timeline -->
+<section class="sec" aria-labelledby="tl-h">
+  <div class="wrap">
+    <div class="center">
+      <p class="mono muted">What to expect</p>
+      <h2 class="h-lg" id="tl-h" style="margin-top:12px">Your First 30 Days on Iodine.</h2>
+    </div>
+    <div class="tl-grid">
+      <div>
+        <ol class="tl">
+          <li class="tl-step on"><span class="tag">Month 1</span><ul><li>More Energy</li><li>Thinking Clearly</li><li>Warmer Hands &amp; Feet</li><li>Brighter Mood</li></ul></li>
+          <li class="tl-step"><span class="tag">Month 3</span><ul><li>Better Endurance</li><li>Increased Metabolism</li><li>Visible Skin Improvement</li></ul></li>
+          <li class="tl-step"><span class="tag">Month 9</span><ul><li>Healthier-looking hair &amp; nails</li><li>More Youthful. Feeling like yourself</li><li>Confidence in the Mirror</li></ul></li>
+        </ol>
+        <div class="howto">
+          <svg class="ic" aria-hidden="true"><use href="#i-pipette"/></svg>
+          <div><b>How To Use It</b><p>Once a day, first thing in the morning. Add one pipette (3 mL in the US) to half a glass of plain water and drink it right away. Wait about 20 minutes before food, coffee, other supplements or medication.</p></div>
+        </div>
+      </div>
+      <div class="collage">
+        <div class="c1"><img src="img/iodine_forest.jpg" alt="Perfect Iodine bottle on bark in sunlit green leaves" loading="lazy"></div>
+        <div class="c2"><img src="img/iodine_teal.jpg" alt="Perfect Iodine bottle on wet rocks by a marsh" loading="lazy"></div>
+        <div class="c3"><img src="img/iodine_driftwood.jpg" alt="Perfect Iodine bottle resting on weathered wood in warm light" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Formula -->
+<section class="sec formula" id="formula" aria-labelledby="f-h">
+  <div class="wrap f-grid">
+    <div>
+      <h2 class="h-xl" id="f-h">Only 2 Ingredients.</h2>
+      <p class="lede" style="margin-top:14px">Purified Water + Iodine. Preserved in Amber Glass. 100% Body Compatible.</p>
+      <div class="halo" style="margin-top:40px"><img src="img/iodine_leaf.jpg" alt="Perfect Iodine bottle on grey granite rocks" loading="lazy"></div>
+    </div>
+    <div>
+      <div class="f-head"><p class="mono muted">What&rsquo;s inside</p><a class="link" href="#compare">How it stacks up <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      <div class="f-acc">
+        <details open>
+          <summary><b>Iodine</b><span class="mono">USP-grade I2 / 300 ppm</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="body"><p>Just two ingredients: USP-grade molecular iodine (I2) and water, at 300 parts per million.</p></div>
+        </details>
+        <details>
+          <summary><b>Purified Water</b><span class="mono">Certified pure</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="body"><p>Perfect Iodine is pure I2 molecular iodine, infused into certified pure water as &ldquo;Dalton molecules&rdquo; with no fluoride or Teflon. It is low dose, high volume.</p></div>
+        </details>
+        <details>
+          <summary><b>Amber Glass</b><span class="mono">Keeps 3 years sealed</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="body"><p>Iodine is unstable and off-gasses, so it needs special packaging. Bottled in amber glass, it keeps for three years sealed.</p></div>
+        </details>
+      </div>
+      <ul class="badges">
+        <li class="badge"><i><svg class="ic" aria-hidden="true"><use href="#i-no"/></svg></i>No kelp</li>
+        <li class="badge"><i><svg class="ic" aria-hidden="true"><use href="#i-no"/></svg></i>No alcohol</li>
+        <li class="badge"><i><svg class="ic" aria-hidden="true"><use href="#i-no"/></svg></i>No glycerin</li>
+        <li class="badge"><i><svg class="ic" aria-hidden="true"><use href="#i-no"/></svg></i>No capsules</li>
+        <li class="badge"><i><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></i>Amber Glass</li>
+        <li class="badge"><i><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></i>100% Body Compatible</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Thyroid + symptoms -->
+<section class="sec" id="symptoms" aria-labelledby="th-h">
+  <div class="wrap">
+    <div class="th-grid">
+      <div>
+        <p class="mono muted">Millions Go Undiagnosed.</p>
+        <h2 class="h-lg" id="th-h" style="margin-top:12px">Iodine Is Required For A Healthy &amp; Happy Thyroid.</h2>
+      </div>
+      <div>
+        <p class="lede">Iodine deficiency can impair thyroid hormone production, which regulates metabolism, energy production, and normal cellular function. When thyroid function becomes impaired, people can experience symptoms commonly associated with aging, including:</p>
+        <ul class="checks" style="margin-top:20px">
+          <li>Persistent fatigue</li><li>Dry, coarse skin</li><li>Thinning hair</li><li>Slower metabolism</li><li>Unwanted weight gain</li><li>Brain fog and memory problems</li><li>Muscle weakness</li><li>Reduced tolerance to cold</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rail-head">
+      <div><p class="mono muted">The Symptoms of Iodine Deficiency</p><h2 class="h-md" style="margin-top:10px">Running Low Can Cause Major Health Problems.</h2></div>
+      <div class="rail-nav"><button class="rbtn" type="button" data-rail-prev="sym" aria-label="Previous"><svg class="ic" aria-hidden="true"><use href="#i-left"/></svg></button><button class="rbtn" type="button" data-rail-next="sym" aria-label="Next"><svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></button></div>
+    </div>
+    <div class="rail" id="rail-sym" tabindex="0" aria-label="Symptoms of iodine deficiency">
+      <article class="sym"><span class="mono">01</span><h3>Energy and metabolism</h3><ul><li>Persistent fatigue or low energy</li><li>Feeling unusually cold, especially hands and feet</li><li>Slower metabolism</li><li>Unexplained weight gain</li><li>Constipation</li><li>Muscle weakness</li></ul></article>
+      <article class="sym"><span class="mono">02</span><h3>Skin, hair, and nails</h3><ul><li>Dry, rough skin</li><li>Hair thinning or hair loss</li><li>Brittle nails</li><li>Puffy face or eyelids</li></ul></article>
+      <article class="sym"><span class="mono">03</span><h3>Brain and mood</h3><ul><li>Brain fog</li><li>Difficulty concentrating</li><li>Memory problems</li><li>Depression or low mood</li><li>Sluggish thinking</li></ul></article>
+      <article class="sym"><span class="mono">04</span><h3>Hormonal and reproductive symptoms</h3><ul><li>Irregular menstrual cycles</li><li>Difficulty getting pregnant</li><li>Fertility problems</li><li>Increased risk of pregnancy complications if deficient during pregnancy</li></ul></article>
+      <article class="sym"><span class="mono">05</span><h3>In children</h3><p class="note">Severe iodine deficiency can cause:</p><ul><li>Impaired brain development</li><li>Learning difficulties</li><li>Developmental delays</li><li>Growth problems</li></ul></article>
+    </div>
+    <p class="h-md thy-line">Your Thyroid Needs Iodine To Function.</p>
+  </div>
+</section>
+
+<!-- Sound familiar -->
+<section class="sec familiar" aria-labelledby="fam-h">
+  <div class="wrap fam-grid">
+    <div>
+      <p class="mono muted">Sound familiar?</p>
+      <h2 class="h-xl" id="fam-h" style="margin-top:12px">You&rsquo;re running on empty without even knowing it.</h2>
+    </div>
+    <div class="fam-cards">
+      <div class="fam-card"><b>Watching More Hair Collect In The Brush Every Day.</b><p>Looking at pictures from five years ago and wondering where your thick, healthy-looking hair went.</p><p>Noticing that your nails are brittle, your skin feels different, your clothes fit differently, and you don't feel attractive anymore.</p></div>
+      <div class="fam-card"><b>Over time, your declining physical health starts changing your identity.</b><p>You don't just feel tired. You start feeling older, less attractive, and less confident.</p></div>
+      <div class="fam-card"><b>Your partner wants to cuddle, talk, laugh, or be intimate, but you feel depleted.</b><p>You start feeling guilty. You wonder whether you're becoming a boring partner. You miss the spontaneous, playful, affectionate version of yourself.</p></div>
+      <div class="fam-card"><b>Fatigue and brain fog have made work increasingly difficult.</b><p>You struggle to concentrate during meetings. You forget little things.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Compare -->
+<section class="sec cmp on-dark" id="compare" aria-labelledby="cmp-h">
+  <img src="img/iodine_driftwood.jpg" alt="" loading="lazy">
+  <div class="wrap cmp-grid">
+    <div>
+      <p class="mono" style="color:var(--lime)">How it stacks up</p>
+      <h2 class="h-lg" id="cmp-h" style="margin-top:12px">Why Perfect Iodine beats iodized salt</h2>
+      <p class="lede">Iodized salt has potassium iodide (iodide), not iodine. Ian calls it &ldquo;a mediocre form, but it&rsquo;s better than nothing.&rdquo;</p>
+    </div>
+    <div class="cmp-card" role="table" aria-label="Perfect Iodine compared with iodized salt">
+      <div class="cmp-row" role="row"><div role="columnheader"><span class="mono" style="color:var(--snow-70)">Compare</span></div><div class="mid" role="columnheader"><span class="tag">Perfect Iodine</span></div><div class="oth" role="columnheader" style="color:var(--snow)">Iodized salt</div></div>
+      <div class="cmp-row" role="row"><div role="cell"><b>Form of iodine</b><small>Pure I2 molecular iodine</small></div><div class="mid" role="cell"><i aria-label="Perfect Iodine: yes"></i></div><div class="oth" role="cell">Potassium iodide (iodide), not iodine</div></div>
+      <div class="cmp-row" role="row"><div role="cell"><b>Ingredients</b><small>Only 2: purified water and iodine</small></div><div class="mid" role="cell"><i aria-label="Perfect Iodine: yes"></i></div><div class="oth" role="cell">Refined salt + iodide</div></div>
+      <div class="cmp-row" role="row"><div role="cell"><b>Sodium load</b><small>None: just iodine and water</small></div><div class="mid" role="cell"><i aria-label="Perfect Iodine: yes"></i></div><div class="oth" role="cell">Yes: it&rsquo;s salt + iodide</div></div>
+      <div class="cmp-row" role="row"><div role="cell"><b>Water</b><small>Certified pure water, no fluoride or Teflon</small></div><div class="mid" role="cell"><i aria-label="Perfect Iodine: yes"></i></div><div class="oth" role="cell">n/a</div></div>
+      <div class="cmp-row" role="row"><div role="cell"><b>Depends on salt intake</b><small>No: taken under the tongue or on the skin</small></div><div class="mid" role="cell"><i aria-label="Perfect Iodine: yes"></i></div><div class="oth" role="cell">Yes</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- More benefits -->
+<section class="sec more" aria-labelledby="more-h">
+  <div class="wrap more-grid">
+    <div>
+      <p class="mono muted">Iodine Benefits</p>
+      <h2 class="h-lg" id="more-h" style="margin-top:12px">More Benefits of Iodine</h2>
+      <ul class="trust">
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></i>60-Day Guarantee</li>
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg></i>Health Canada Licensed</li>
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-lab"/></svg></i>GMP Certified</li>
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-family"/></svg></i>Family Owned Since 2007</li>
+      </ul>
+    </div>
+    <div class="mcards">
+      <div class="mcard"><svg class="ic" aria-hidden="true"><use href="#i-gut"/></svg><h3>Supports Healthy Digestion</h3><p>You may experience Less bloating. Become more regular. Feel lighter &amp; more comfortable after eating.</p></div>
+      <div class="mcard"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg><h3>Reproductive Health</h3><p>You may experience Healthier Hormone levels, more regular cycles, and an increased desire for intimacy.</p></div>
+      <div class="mcard"><svg class="ic" aria-hidden="true"><use href="#i-moon"/></svg><h3>Deep &amp; Restful Sleep</h3><p>You may start falling asleep easier and waking up more rested with energy to tackle the day.</p></div>
+      <div class="mcard"><svg class="ic" aria-hidden="true"><use href="#i-balance"/></svg><h3>Emotional Balance</h3><p>You may feel calmer, more patient, and emotionally like yourself again.</p></div>
+      <div class="mcard"><svg class="ic" aria-hidden="true"><use href="#i-temp"/></svg><h3>Body Temperature</h3><p>You may notice your hands and feet aren&rsquo;t feeling so cold all the time.</p></div>
+      <div class="mcard"><svg class="ic" aria-hidden="true"><use href="#i-run"/></svg><h3>Physical Stamina</h3><p>You may notice more endurance for activities and have an easier time saying YES to making new memories.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Halogens -->
+<section class="sec" aria-labelledby="hal-h">
+  <div class="wrap hal-grid">
+    <div>
+      <p class="mono muted">Cellular detox</p>
+      <h2 class="h-xl" id="hal-h" style="margin-top:12px">Detoxes Halogens out of your cells.</h2>
+      <p class="lede" style="margin-top:16px">Every Cell In Your Body Has An Iodine Receptor.</p>
+      <div class="receptor"><span class="el">I<small>Iodine</small></span><span>Iodine Parked in Every Spot = Healthy Cellular Function.</span></div>
+    </div>
+    <ul class="hal-list">
+      <li class="hal"><span class="el">F<small>Fluorine</small></span><div><h3>Fluorine</h3><p>Commonly in tooth paste and tap water.</p></div></li>
+      <li class="hal"><span class="el">Cl<small>Chlorine</small></span><div><h3>Chlorine</h3><p>Often found in public pools, hottubs, &amp; tap water.</p></div></li>
+      <li class="hal"><span class="el">Br<small>Bromine</small></span><div><h3>Bromine</h3><p>Commonly found in baked goods, mattress foam, and certain medications.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Paired: children + pregnancy -->
+<section class="sec" style="padding-top:0" aria-label="Children and pregnancy">
+  <div class="wrap">
+    <div class="pair" style="margin-top:0">
+      <article class="pcard">
+        <div class="pimg"><img src="img/iodine_forest.jpg" alt="Perfect Iodine bottle in a golden-hour wildflower meadow" loading="lazy"></div>
+        <div class="pbody"><span class="mono">Children's Brain Development &amp; Healthy Growth</span><h2 class="h-md">Little Bodies. Big Developmental Needs.</h2><p>Iodine plays a critical role in children&rsquo;s brain development, learning, &amp; healthy growth. Their developing brains depend on thyroid hormones, which require iodine. Getting enough of this essential mineral helps support normal cognitive and physical development during the years that matter most.</p></div>
+      </article>
+      <article class="pcard">
+        <div class="pimg"><img src="img/iodine_teal.jpg" alt="Perfect Iodine bottle on a sunlit lakeshore" loading="lazy"></div>
+        <div class="pbody"><span class="mono">Pregnancy &amp; Baby&rsquo;s Brain Development.</span><h2 class="h-md">Supporting Healthy Development Before Baby&rsquo;s First Breath.</h2><p>From the earliest stages of pregnancy, Iodine is essential for producing thyroid hormones that support your baby&rsquo;s developing brain and nervous system. Your iodine needs increase during pregnancy, making adequate intake especially important for supporting healthy fetal growth and development.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Kit + subscription paired cards -->
+<section class="sec" style="padding-top:0" aria-labelledby="kit-h">
+  <div class="wrap">
+    <h2 class="h-lg" id="kit-h">Choose how you buy</h2>
+    <div class="pair">
+      <article class="pcard">
+        <div class="pimg"><img src="img/iodine_rocks.jpg" alt="Perfect Iodine 500 mL amber glass bottle on cream linen" loading="lazy"></div>
+        <div class="pbody"><h3>Perfect Iodine Kit · 500 mL</h3><p>Only 2 Ingredients. Purified Water + Iodine.</p>
+          <ul class="plist">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-bottle"/></svg><div><b>Perfect Iodine 500 mL</b><small>Amber glass · 300 ppm molecular I2</small></div></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-kit"/></svg><div><b>Sprayer, pipette &amp; measuring cup</b><small>Included in the Kit</small></div></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-cup"/></svg><div><b>About 166 servings</b><small>3 mL per serving</small></div></li>
+          </ul></div>
+      </article>
+      <article class="pcard">
+        <div class="pimg"><img src="img/iodine_forest.jpg" alt="Perfect Iodine bottle among ferns on mossy stone" loading="lazy"></div>
+        <div class="pbody"><h3>Subscribe &amp; save 20%</h3><p>$79.20 instead of $99. You save $19.80 on every delivery.</p>
+          <ul class="plist">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><div><b>Every 4 weeks up to every 12 months</b><small>You choose</small></div></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><div><b>60-day guarantee</b><small>On your first bottle, no return needed</small></div></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg><div><b>One-time purchase</b><small>$99</small></div></li>
+          </ul>
+          <a class="btn" href="https://activationproducts.com/perfect-iodine-kit" style="align-self:flex-start;margin-top:6px">Get the Kit</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="sec" id="reviews" style="background:#fff" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="rev-top">
+      <p class="mono muted">Six months in</p>
+      <h2 class="h-lg" id="rev-h">How People Feel After Being On Iodine For 6 Months.</h2>
+      <div class="score"><span class="n">4.64</span><div><span class="s" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><small>Based on 222 verified ratings</small></div></div>
+    </div>
+    <div class="revs clamped" id="revs">
+      <article class="rev"><div class="who"><span class="tag">Six months in</span></div><div><span class="s" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><h3>I Finally Feel Like Myself Again!</h3><p>For years, I felt like I was slowly losing the woman I used to be. I was tired, frustrated, and honestly starting to feel old. Now I finally feel like ME again, and I can&rsquo;t tell you how amazing that feels!</p></div></article>
+      <article class="rev"><div class="who"><span class="tag">Six months in</span></div><div><span class="s" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><h3>I Have My Energy and Excitement for Life Back!</h3><p>I&rsquo;m not just dragging myself through each day anymore. I wake up feeling refreshed, excited, and ready to take on the day. I actually WANT to do things again!</p></div></article>
+      <article class="rev"><div class="who"><span class="tag">Six months in</span></div><div><span class="s" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><h3>I Feel Like My Best Years Are Still Ahead of Me!</h3><p>I had started believing that getting older just meant feeling worse every year. Now I feel hopeful about my future again! I&rsquo;m dreaming, making plans, and looking forward to everything life still has in store for me.</p></div></article>
+      <article class="rev"><div class="who"><span class="tag">Six months in</span></div><div><span class="s" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><h3>I Feel Like a Better Wife!</h3><p>I actually have energy left for my husband now! I want to go on dates, be affectionate, laugh together, and enjoy being intimate again. I feel like we&rsquo;re reconnecting with parts of our relationship I&rsquo;d really missed.</p></div></article>
+      <article class="rev"><div class="who"><span class="tag">Six months in</span></div><div><span class="s" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><h3>I Can Finally Be the Mom and Grandma I&rsquo;ve Always Wanted to Be!</h3><p>I have so much more patience and energy for my family. I can play with my kids and grandkids, make memories, and actually enjoy our time together instead of constantly feeling exhausted or irritated.</p></div></article>
+      <article class="rev"><div class="who"><span class="tag">Six months in</span></div><div><span class="s" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><h3>I Feel Beautiful and Confident Again!</h3><p>My hair is looking and feeling healthier, my nails are stronger, and I&rsquo;m finally starting to recognize the woman looking back at me in the mirror. I didn&rsquo;t realize how much my confidence had suffered until I started getting it back!</p></div></article>
+      <article class="rev"><div class="who"><span class="tag">Six months in</span></div><div><span class="s" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><h3>I Feel Happier, Calmer, and More Emotionally Balanced!</h3><p>I don&rsquo;t feel like I&rsquo;m on an emotional roller coaster anymore. I&rsquo;m less irritable, more patient, and just genuinely happier. Even my family has noticed the difference!</p></div></article>
+      <article class="rev"><div class="who"><span class="tag">Six months in</span></div><div><span class="s" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><h3>My Body Finally Feels Like It&rsquo;s Working Again!</h3><p>My metabolism doesn&rsquo;t feel so sluggish anymore, my hands and feet aren&rsquo;t constantly freezing, and I don&rsquo;t feel like I&rsquo;m fighting against my own body every single day. It&rsquo;s such a relief!</p></div></article>
+      <article class="rev"><div class="who"><span class="tag">Six months in</span></div><div><span class="s" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><h3>I Have My Mental Clarity and Motivation Back!</h3><p>That awful brain fog has started lifting! I can focus, think clearly, get things done, and actually feel proud of what I&rsquo;m accomplishing again. I feel capable and motivated in ways I haven&rsquo;t felt in years.</p></div></article>
+      <article class="rev"><div class="who"><span class="tag">Six months in</span></div><div><span class="s" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><h3>I Finally Feel Free to Live My Life Again!</h3><p>I can say YES to vacations, adventures, friendships, date nights, and spontaneous plans without wondering if I&rsquo;ll have enough energy to enjoy them. I feel like a whole world of possibilities has opened up for me!</p></div></article>
+    </div>
+    <div class="more-btn no-js-hide"><button class="btn ghost" type="button" data-more aria-controls="revs" aria-expanded="false">View All</button></div>
+    <div class="blessing">
+      <h3 class="h-md">And the Biggest Blessing of All?</h3>
+      <p>I genuinely feel like I&rsquo;ve been given a second chance at life. I didn&rsquo;t realize how much of myself I&rsquo;d lost until I started feeling better. I&rsquo;m happier, more confident, more present with the people I love, and more excited about my future than I&rsquo;ve been in years. I honestly thought this was just what getting older felt like. I had no idea I could feel this good again!</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<!-- v2: guarantee -->
+<section class="sec guar on-dark" id="guarantee2" aria-labelledby="guarantee2-h">
+  <div class="wrap guar-grid">
+    <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="60-day guarantee"><defs><path id="sealguarantee2" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><circle class="ring" cx="100" cy="100" r="98"/><circle class="inner" cx="100" cy="100" r="58"/><text font-size="13.5"><textPath href="#sealguarantee2" startOffset="0">60-DAY GUARANTEE · NO RETURN NEEDED · 60-DAY GUARANTEE ·</textPath></text><text class="num" x="100" y="112" text-anchor="middle" font-size="58">60</text><text x="100" y="136" text-anchor="middle" font-size="12">DAYS</text></svg>
+    <div>
+      <p class="mono">60-Day Guarantee</p>
+      <h2 class="h-lg" id="guarantee2-h">60-day guarantee on your first bottle, no return needed.</h2>
+      <ul class="trust">
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></i>60-Day Guarantee</li>
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg></i>Health Canada Licensed</li>
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-lab"/></svg></i>GMP Certified</li>
+        <li><i><svg class="ic" aria-hidden="true"><use href="#i-family"/></svg></i>Family Owned Since 2007</li>
+      </ul>
+      <a class="btn" href="#offers">Claim your discount</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <div>
+      <h2 class="h-xl" id="faq-h">Questions?<br>Your questions, answered.</h2>
+      <a class="btn" href="https://activationproducts.com/perfect-iodine-kit" style="margin-top:28px">Shop the Kit</a>
+    </div>
+    <div class="acc">
+      <details open>
+        <summary>How much Iodine does Ian take daily? <span class="pm" aria-hidden="true"></span></summary>
+        <div class="body"><p>Ian Takes 1 capful filled to the top every day. Which is about 5,000 micrograms. This is why he made the Iodine in a 500ML bottle. He goes through one full bottle per month.</p><p class="fine">*This is not our recommendation. It&rsquo;s simply Ian&rsquo;s personal protocol. We recommend following the advice of the FDA which is 150mcg daily. Please ask your doctor if you have any questions.</p></div>
+      </details>
+      <details>
+        <summary>How much iodine do you need? <span class="pm" aria-hidden="true"></span></summary>
+        <div class="body"><ul class="bul"><li>Adults: 150 mcg daily</li><li>Pregnancy: 220 mcg daily</li><li>Breastfeeding: 290 mcg daily</li><li>Children 9-13: 120mcg daily</li><li>Children 1-8: 90mcg daily</li></ul><p class="fine">*Numbers according to the FDA.</p><p class="fine">*Ian Personally takes one capful of perfect iodine every morning which is about 5,000 micrograms daily</p><p><b style="font-weight:500">Important Note:</b> A 2013 Japanese study found that some participants periodically consumed more than:</p><ul class="bul"><li>2,200 mcg in a day</li><li>3,000 mcg in a day</li><li>5,000 mcg in a day</li><li>Even 10,000 mcg in a day</li></ul><p class="fine">These were intermittent high-intake days, not necessarily their daily averages.</p></div>
+      </details>
+      <details>
+        <summary>Why Perfect Iodine beats iodized salt? <span class="pm" aria-hidden="true"></span></summary>
+        <div class="body"><p>Iodized salt has potassium iodide (iodide), not iodine. Ian: &ldquo;it's not iodine, it's iodide.&rdquo; He calls it &ldquo;a mediocre form, but it's better than nothing.&rdquo;</p><p>The salt is also refined, which he says makes the salt itself harmful. Table salt was condemned from the 1970s, so people moved away from it. The iodine went with it, though trace amounts in food were never enough.</p><p>Iodine is unstable and off-gasses, so it needs special packaging. Perfect Iodine is pure I2 molecular iodine, infused into certified pure water as &ldquo;Dalton molecules&rdquo; with no fluoride or Teflon. It is low dose, high volume.</p><p>In the body, about 90% converts to iodide in the stomach and feeds the thyroid. He also says pure iodine helps clear the bromide and fluoride that block the thyroid's receptor sites.</p><p>It's taken under the tongue or on the skin, so it doesn't depend on salt intake.</p></div>
+      </details>
+      <details>
+        <summary>Why does Ian recommend more than the RDA? <span class="pm" aria-hidden="true"></span></summary>
+        <div class="body"><p>He says the North American RDA is about 150 mcg. He takes 5,000 mcg a day, a full capful.</p><p>His reasoning: other countries recommend far more. He says Japan's figure is 10,000 mcg/day, and elsewhere 5,000 to 10,000. His question: &ldquo;We all have the same physical bodies. Why would Japan say that?&rdquo;</p><p>He frames 150 mcg as the amount that prevents goiter, not the amount for the whole body. He says every cell needs iodine.</p><p>He pairs it with about 400 mcg of selenium a day. He says iodine without selenium isn't doing you a service.</p></div>
+      </details>
+      <details>
+        <summary>Why is deficiency so common? <span class="pm" aria-hidden="true"></span></summary>
+        <div class="body"><p>Iodine is in very little food. Seafood is the main source, and inland people never got enough. Ian says soil and food carry less than they once did.</p><p>Iodized salt was the only fix, and it's mediocre (iodide only). Salt use has since dropped.</p><p>Bromide, fluoride and chlorine in water, food and the environment block the thyroid receptors. He also says radiation (WiFi, 5G) raises the need.</p><p>Nobody tells people to supplement. His line: &ldquo;you don't know what you don't know,&rdquo; and deficiency is &ldquo;a gentle wearing down effect in the background.&rdquo;</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Closing -->
+<section aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="close-box on-dark">
+      <div class="ctext">
+        <span class="tag lime">Perfect Iodine · 500 mL</span>
+        <h2 class="h-xl" id="close-h">The Fountain Of Youth.</h2>
+        <p>The #1 Doctor Recommended Iodine. Made in its perfect form with Only 2 Ingredients.</p>
+        <a class="btn light" href="https://activationproducts.com/perfect-iodine-kit">Get the Perfect Iodine Kit <svg class="ic" aria-hidden="true" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="cimg"><img src="img/iodine_rocks.jpg" alt="Perfect Iodine bottle on moss in a misty forest" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top"><img src="img/logo_bone.png" alt="Activation"> <small>Perfect Iodine</small></a>
+        <p class="state">The #1 Doctor Recommended Iodine. Only <span class="chip">I2</span> + <span class="chip">H2O</span> in Amber Glass.</p>
+        <p style="margin-top:18px;color:var(--snow-70);font-size:15px">Family owned since 2007. Trusted by 215,000+ customers.</p>
+      </div>
+      <div class="foot-links">
+        <div><h4>Shop</h4><ul><li><a href="https://activationproducts.com/perfect-iodine-kit">Perfect Iodine Kit</a></li><li><a href="https://activationproducts.com/perfect-iodine-kit">Subscribe &amp; save 20%</a></li></ul></div>
+        <div><h4>Learn</h4><ul><li><a href="#benefits">Benefits</a></li><li><a href="#formula">Only 2 Ingredients</a></li><li><a href="#compare">Compare</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      </div>
+    </div>
+    <p class="disc">Activation Products are food supplements for nutritional purposes only. If you have a medical concern, please consult a physician. These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease. The information on this page is not medical advice.</p>
+  </div>
+</footer>
+
+<div class="sticky" role="region" aria-label="Get the Kit">
+  <img src="img/iodine_rocks.jpg" alt="">
+  <div class="st"><b>Perfect Iodine Kit · 500 mL</b><span data-sticky-price>3 bottles · $198 · You save $99</span></div>
+  <a class="btn" href="https://activationproducts.com/perfect-iodine-kit" data-stbtn>Save $99</a>
+</div>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');document.body.classList.add('js');
+  // gallery
+  var g=document.querySelector('[data-gallery]');
+  if(g){
+    var track=g.querySelector('.track'),slides=[].slice.call(g.querySelectorAll('.slide')),thumbs=[].slice.call(g.querySelectorAll('.thumb')),cur=g.querySelector('[data-cur]'),idx=0,raf;
+    function go(i,smooth){i=(i+slides.length)%slides.length;track.scrollTo({left:slides[i].offsetLeft,behavior:smooth===false?'auto':'smooth'});set(i)}
+    function set(i){if(i===idx&&cur.textContent==String(i+1))return;idx=i;cur.textContent=i+1;thumbs.forEach(function(t,k){t.setAttribute('aria-current',k===i?'true':'false')});var th=thumbs[i];if(th){var p=th.parentNode;var l=th.offsetLeft-p.offsetLeft;if(l<p.scrollLeft||l+th.offsetWidth>p.scrollLeft+p.clientWidth){p.scrollTo({left:l-8,behavior:'smooth'})}}}
+    track.addEventListener('scroll',function(){cancelAnimationFrame(raf);raf=requestAnimationFrame(function(){var i=Math.round(track.scrollLeft/track.clientWidth);if(i!==idx)set(i)})},{passive:true});
+    g.querySelector('.prev').addEventListener('click',function(){go(idx-1)});
+    g.querySelector('.next').addEventListener('click',function(){go(idx+1)});
+    thumbs.forEach(function(t,k){t.addEventListener('click',function(){go(k)})});
+    track.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();go(idx+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(idx-1)}});
+    window.addEventListener('resize',function(){go(idx,false)});
+  }
+  // plan selector
+  var radios=[].slice.call(document.querySelectorAll('input[name="plan"]'));
+  function plan(){var r=document.querySelector('input[name="plan"]:checked');if(!r)return;var sub=r.value==='sub';
+    document.querySelector('[data-cta-price]').textContent=r.getAttribute('data-price');
+    document.querySelector('[data-now]').textContent=r.getAttribute('data-price');
+    document.querySelector('[data-was]').style.display=sub?'':'none';
+    document.querySelector('[data-save]').style.display=sub?'':'none';
+    document.querySelector('[data-sticky-price]').textContent=sub?'$79.20 · Subscribe & save 20%':'$99 · One-time purchase';}
+  radios.forEach(function(r){r.addEventListener('change',plan)});plan();
+  // rails
+  document.querySelectorAll('[data-rail-prev],[data-rail-next]').forEach(function(b){b.addEventListener('click',function(){var id=b.getAttribute('data-rail-prev')||b.getAttribute('data-rail-next');var r=document.getElementById('rail-'+id);var dir=b.hasAttribute('data-rail-next')?1:-1;var c=r.firstElementChild;r.scrollBy({left:dir*(c?c.offsetWidth+12:300),behavior:'smooth'})})});
+  // timeline activation
+  var steps=[].slice.call(document.querySelectorAll('.tl-step'));
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('on')})},{rootMargin:'0px 0px -35% 0px'});steps.forEach(function(s){io.observe(s)})}else{steps.forEach(function(s){s.classList.add('on')})}
+  // reviews view all
+  var mb=document.querySelector('[data-more]'),rv=document.getElementById('revs');
+  if(mb&&rv){mb.addEventListener('click',function(){var open=rv.classList.toggle('clamped')===false;mb.setAttribute('aria-expanded',open?'true':'false');mb.textContent=open?'Show fewer':'View All'})}
+})();
+</script>
+<script>
+// v2: bundle offer selector
+(function(){var rs=[].slice.call(document.querySelectorAll('input[name="offer"]'));if(!rs.length)return;
+function q(a){return document.querySelector(a)}
+function up(){var r=q('input[name="offer"]:checked');if(!r)return;var was=r.getAttribute('data-was'),save=r.getAttribute('data-save');
+q('[data-now]').textContent=r.getAttribute('data-now');var w=q('[data-was]');w.textContent=was;w.style.display=was?'':'none';
+var sv=q('[data-save]');sv.textContent=save;sv.style.display=save?'':'none';q('[data-cta]').textContent=r.getAttribute('data-cta');
+var sp=q('[data-sticky-price]');if(sp)sp.textContent=r.getAttribute('data-sticky');var sb=q('[data-stbtn]');if(sb)sb.textContent=r.getAttribute('data-stbtn');}
+rs.forEach(function(r){r.addEventListener('change',up)});up();})();
+</script>
+<script>
+// Dec 21: light glass on the nav once scrolled
+(function(){var h=document.querySelector('.hdr');if(!h)return;function f(){h.classList.toggle('solid',scrollY>10)}addEventListener('scroll',f,{passive:true});f();})();
+</script>
+</body>
+</html>
