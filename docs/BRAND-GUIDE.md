@@ -10,6 +10,7 @@
 > | Card titles | Cormorant Garamond Light 300, 32–40px | Cormorant Garamond Regular 400, 32px |
 > | Glass panel | See-through navy, `rgba(14,27,61,.58)` | #55626B to #2B5A50 to #0E1B3D, with a solid navy fallback |
 > | The one italic word | Gold everywhere | Gold on dark, blue on light |
+> | Page colors | About 60% dark and 40% light, led by navy | Light sections, full photos and the Instagram tones (see [Page tones](#page-tones)) |
 > | Corners | 28px on panels and cards | 28px on large panels, 22px on cards |
 >
 > Copper is out. Anything the Dec 22 guide doesn't mention carries over from Dec 21.
@@ -249,7 +250,7 @@ Website Brand Guide
 
 Deep Winter, *applied.*
 
-Deep navy, soft bone and a touch of gold. Thin, elegant headlines over dark, moody bottle photos. Use it to make every other page on activationproducts.com look like it belongs to the same company.
+Deep navy, soft green, ocean teal, cream and a touch of gold. Thin, elegant headlines over dark, moody bottle photos. Use it to make every other page on activationproducts.com look like it belongs to the same company.
 
 - VOL. 02 · DEEP WINTER
 - SOURCE: THE LIVE DEEP WINTER PAGE, MEASURED 22 DEC 2026
@@ -257,17 +258,18 @@ Deep navy, soft bone and a touch of gold. Thin, elegant headlines over dark, moo
 
 ## 01 · Colour
 
-### Light ground, navy as the accent, one accent at a time.
+### Light sections, full photos and the Instagram tones.
 
-Pages are mostly light. Lead with Paper, Bone and full photos. Use Ink for text, buttons, the slim top strip, the cart bar and the footer. No big navy sections. Product cards and menus still sit on Ink. Gold is for the one italic word on dark; Miron blue is for links, numbers, small marks and the italic word on light. The muted naturals are for section dots and tints, never for large areas.
+New pages mix light sections, full photos and the Instagram tones. Navy is one color in the mix, never the only one. Don't put two dark sections back to back. Gold is for the one italic word on dark (#A99F7B on navy, #DCD4B8 on green or teal); Miron blue is for links, numbers, small marks and the italic word on light. The muted naturals are for section dots and tints, never for large areas.
 
 | Name | Hex | Use |
 |---|---|---|
-| Ink | #0E1B3D | Navy. Text, headlines, buttons, slim top strip, cart bar, footer and drawer. |
-| Ink 2 | #14244F | Card navy. Behind the product cards. |
+| Ink | #0E1B3D | Navy. Text, headlines and buttons. Also one of the page tones below. |
+| Ink 2 | #14244F | Card navy. Behind older product cards. New ones use the page tones below. |
 | Paper | #FBF9F5 | Default page background. |
 | Bone | #F2EEE6 | Text and buttons on navy. Also a second light background. |
-| Cool Gold | #A99F7B | The one italic word on dark, plus tiny numbers. Never words on light. |
+| Cool Gold | #A99F7B | The one italic word on navy, plus tiny numbers. Never words on light. |
+| Light Gold | #DCD4B8 | Small gold words on green or teal. |
 | Miron Blue | #1F2F7A | Links, numbers, small accents, and the italic word on light. |
 | Sage | #8FA58B | Category dot · Perfect Elements. |
 | Sea | #7FA7B5 | Category dot · Perfect Press oils. |
@@ -277,6 +279,24 @@ Pages are mostly light. Lead with Paper, Bone and full photos. Use Ink for text,
 | Muted | #5E5D58 | Secondary copy and captions on light. |
 | Glass grey | #55626B | Where the glass panels start. |
 | Glass green | #2B5A50 | The middle of the glass panels, before they fade to navy. |
+
+### Page tones
+
+The Instagram tones, and where each one goes on a page.
+
+| Tone | Value | Where |
+|---|---|---|
+| Green blend | `linear-gradient(135deg,#55626B 0%,#2B5A50 52%,#0E1B3D 100%)` | Top strip, cart bar, "What is inside", a product card |
+| Ocean teal | `linear-gradient(145deg,#15686B 0%,#0D4B51 46%,#052329 100%)` | A product card, footer |
+| Navy-teal | `linear-gradient(160deg,#0E1B3D,#123232)` | A product card, phone menu |
+| Navy (Ink) | `#0E1B3D` | Compare table with a cream column. Glass card on the forest guarantee |
+| Golden sand | `linear-gradient(155deg,#F7EFDD 0%,#EBDCB9 70%,#CDB67F 125%)` | Reviews |
+| Mist | `linear-gradient(160deg,#EEF0EC,#E4E9E5)` | Trust row, questions |
+| Cream (Bone) | `#F2EEE6` | Research |
+| Warm white (Paper) | `#FBF9F5` | Ian's words, and the background behind the product cards |
+| Clear forest photo | The photo, with a light card on top | Buy box |
+
+**Small gold words:** #DCD4B8 on green or teal, #A99F7B on navy.
 
 **No copper.** It was in an older palette (#B8673A). Use Miron blue instead.
 
@@ -288,7 +308,7 @@ Cormorant Garamond says it. Montserrat labels it. Work Sans explains it. A page 
 
 - **Cormorant Garamond · Light 300 for statements, Regular 400 for card titles · line-height .95–1.1 · letter-spacing −.01em on statements**
   - Sample: The protocol, *perfected.*
-  - Rule: One word per statement goes italic, never two, never a whole phrase. Gold on dark, Miron blue on light. Hero 52px on a phone and 95px on a computer. Section heads 34–42px on a phone and up to 78px on a computer. Card titles 32px. Keep headlines thin and short, never heavy or bold.
+  - Rule: One word per statement goes italic, never two, never a whole phrase. Gold on navy, light gold (#DCD4B8) on green or teal, Miron blue on light. Hero 52px on a phone and 95px on a computer. Section heads 34–42px on a phone and up to 78px on a computer. Card titles 32px. Keep headlines thin and short, never heavy or bold.
 - **Montserrat · Bold 700 for labels and eyebrows, SemiBold 600 for buttons**
   - Sample: Ian's Core Six · Formulated by Ian Clark · Shop all products
   - Rule: Always uppercase. Tracking .2em for labels, eyebrows and kickers, .16em for buttons, .18em for pills. 12px. Never used for sentences.
@@ -437,13 +457,15 @@ Order matters: the pieces every page shares come first, so each later page inher
 ## Do and don't
 
 **Do**
-- Lead with cream or white and full photos
+- Mix light sections, full photos and the Instagram tones
 - Keep headlines thin and short
 - Put one word in italics
 - Keep product card words big enough to read on a phone
 - Use photos from the approved set
 
 **Don't**
+- No all-navy pages
+- No two dark sections back to back
 - No copper
 - No gold words on light backgrounds
 - No heavy, bold headlines
@@ -467,7 +489,9 @@ Fonts:
 This is the Dec 21 guide page's stylesheet with the Dec 22 values put in and embedded photos replaced with `PHOTO`. The first block holds the design tokens. Class names such as `.glassdemo`, `.cmp` and `.sp-stage` belong to the guide page's own demos, so take the values and rename as needed.
 
 ```css
-:root{--ink:#0E1B3D;--ink2:#14244F;--bone:#F2EEE6;--paper:#FBF9F5;--stone:#D9D3C7;--sage:#8FA58B;--sea:#7FA7B5;--slate:#5B7896;--clay:#B98A7E;--muted:#5E5D58;--gold:#A99F7B;--miron:#1F2F7A;--glass-grey:#55626B;--glass-green:#2B5A50;
+:root{--ink:#0E1B3D;--ink2:#14244F;--bone:#F2EEE6;--paper:#FBF9F5;--stone:#D9D3C7;--sage:#8FA58B;--sea:#7FA7B5;--slate:#5B7896;--clay:#B98A7E;--muted:#5E5D58;--gold:#A99F7B;--soft-gold:#DCD4B8;--miron:#1F2F7A;--glass-grey:#55626B;--glass-green:#2B5A50;
+--green:linear-gradient(135deg,#55626B 0%,#2B5A50 52%,#0E1B3D 100%);--teal:linear-gradient(145deg,#15686B 0%,#0D4B51 46%,#052329 100%);--navy-teal:linear-gradient(160deg,#0E1B3D,#123232);
+--sand:linear-gradient(155deg,#F7EFDD 0%,#EBDCB9 70%,#CDB67F 125%);--mist:linear-gradient(160deg,#EEF0EC,#E4E9E5);
 --serif:"Cormorant Garamond",Georgia,serif;--sans:"Work Sans",Helvetica,Arial,sans-serif;--mono:"Montserrat",Helvetica,Arial,sans-serif;
 --gl-sheen:linear-gradient(135deg,rgba(255,255,255,.24) 0%,rgba(255,255,255,.08) 28%,rgba(255,255,255,0) 52%);
 --gl-dark:linear-gradient(135deg,#55626B 0%,#2B5A50 52%,#0E1B3D 100%);--gl-light:linear-gradient(135deg,rgba(255,255,255,.72),rgba(236,240,238,.55));
@@ -484,7 +508,7 @@ b,strong{font-weight:500}
 h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-.01em}
 h3{font-size:32px;font-weight:400;letter-spacing:0}
 em{font-style:italic;color:var(--miron)}
-.mast em,.gl-dark em,.sp-panel em,footer em{color:var(--gold)}
+.mast em{color:var(--gold)}.gl-dark em,.sp-panel em,footer em{color:var(--soft-gold)}
 p{line-height:1.6}
 .note{font-size:14.5px;color:var(--muted);line-height:1.65;max-width:62ch}
 /* masthead */
@@ -572,7 +596,7 @@ td:last-child{color:var(--muted)}
 .steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.16em;color:var(--miron);padding-top:4px}
 .steps b{display:block;font-size:17px;margin-bottom:4px}
 .steps p{font-size:14.5px;color:var(--muted)}
-footer{background:var(--ink);color:var(--bone);padding:54px 0 64px;margin-top:0}
+footer{background:var(--teal);color:var(--bone);padding:54px 0 64px;margin-top:0}
 footer .eyebrow{opacity:.65}
 footer p{font-size:14.5px;opacity:.82;max-width:70ch;margin-top:12px}
 @media (max-width:860px){
@@ -595,7 +619,8 @@ The "Use" column is a working choice, not a brand ruling.
 **Contrast (calculated)**
 
 - Cool Gold on Ink is 6.4:1. On Paper it is only 2.5:1, so use Miron Blue there.
-- On the glass panel, gold is 3.0:1 on the green and 2.4:1 on the grey. Keep a gold word large and toward the navy corner.
+- On the green blend and the glass panel, use Light Gold #DCD4B8: 5.3:1 on the green, 4.2:1 on the grey. Keep small gold words off the grey corner. Cool Gold is only 3.0:1 on the green and 2.4:1 on the grey.
+- On Ocean teal, Light Gold is 4.4:1 in the lightest corner and 6.6:1 or more past the middle.
 - Bone on the glass panel is 6.8:1 on the green and 5.4:1 on the grey, and about 3:1 in the brightest top-left corner. Keep small text out of that corner.
 - Miron Blue on Ink is 1.4:1, which is unreadable. Use Miron Blue on light backgrounds only (11.4:1 on Paper).
 - Ink on Bone is 14.6:1 and Muted on Paper is 6.3:1.
