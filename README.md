@@ -2,7 +2,7 @@
 
 > **Building something new? Follow the brand guide: [docs/BRAND-GUIDE.md](docs/BRAND-GUIDE.md).** It covers all new pages, product templates, emails and swipe cards. Existing pages don't change unless the brand owner asks.
 >
-> **Photos, for now (Dec 21, 2026):** Only use photos from the approved set. Use a placeholder for anything else. No AI-generated or stock product photos. See the [approved list](docs/BRAND-GUIDE.md#approved-photos-by-product).
+> **Photos, for now (Dec 21, 2026):** Only use photos from the approved set. Use a placeholder for anything else. Don't generate new AI product photos or use stock product photos. See the [approved list](docs/BRAND-GUIDE.md#approved-photos-by-product).
 
 **What this is:** a standalone copy of the Perfect Iodine product page.
 
