@@ -293,7 +293,7 @@ The Instagram tones, and where each one goes on a page.
 | Golden sand | `linear-gradient(155deg,#F7EFDD 0%,#EBDCB9 70%,#CDB67F 125%)` | Reviews |
 | Mist | `linear-gradient(160deg,#EEF0EC,#E4E9E5)` | Trust row, questions |
 | Cream (Bone) | `#F2EEE6` | Research |
-| Warm white (Paper) | `#FBF9F5` | Ian's words, and the background behind the product cards |
+| Warm white (Paper) | `#FBF9F5` | The founder's words, and the background behind the product cards |
 | Clear forest photo | The photo, with a light card on top | Buy box |
 
 **Small gold words:** #DCD4B8 on green or teal, #A99F7B on navy.
