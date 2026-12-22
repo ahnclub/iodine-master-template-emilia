@@ -36,7 +36,7 @@ This covers every spot where a logo goes: headers, footers, emails, cards and gr
 
 > **Only use photos from the approved set. Use a placeholder for anything else. Don't generate new AI product photos or use stock product photos.**
 
-These 66 files (62 photos, 4 logos and icons) are the whole approved set as of Dec 22, 2026, including 10 photos added that day. Anything not listed needs a labeled placeholder on new work, including other photos already in this repo. If this section and section 07 of the guide differ, follow this section.
+These 68 files (64 photos, 4 logos and icons) are the whole approved set as of Dec 22, 2026, including 10 photos added that day and 2 Solaris photos with a corrected label. Anything not listed needs a labeled placeholder on new work, including other photos already in this repo. If this section and section 07 of the guide differ, follow this section.
 
 The photo files are not stored in this repo. Two are already here as smaller crops under other names, and are fine to use: `img/iodine_rocks.jpg` (from `split_iodine.jpg`) and `img/iodine_forest.jpg` (from `hero_activation.jpg`). The two current Activation logos are in `docs/logo/`. For any other photo, ask the brand owner for the file, giving the description and size below, and use a labeled placeholder until you have it.
 
@@ -97,8 +97,10 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 
 | File | Shows | Pixels | Larger version |
 |---|---|---|---|
-| `card_solaris.jpg` | Solaris | 1600 x 1360 |  |
-| `orbit_solaris.jpg` | Solaris | 1200 x 1200 |  |
+| `activation-solaris-corrected-card.jpg` | Solaris 15 mL on wood, orange background, corrected label | 1600 x 1360 |  |
+| `activation-solaris-corrected-square.jpg` | Solaris 15 mL on wood, orange background, square, corrected label | 1200 x 1200 |  |
+| `card_solaris.jpg` | Solaris, old label with wrong words. **Use the corrected version** | 1600 x 1360 | `activation-solaris-corrected-card.jpg` (same size) |
+| `orbit_solaris.jpg` | Solaris, old label with wrong words. **Use the corrected version** | 1200 x 1200 | `activation-solaris-corrected-square.jpg` (same size) |
 | `cs_card_solaris.png` | Solaris (cut-out, small images only) | 228 x 228 |  |
 
 **Ease Magnesium**
@@ -224,7 +226,7 @@ Covered, but only partly:
 - **Perfect Iodine 125 mL:** only one 304-pixel cut-out, with the Canadian label.
 - **Perfect Iodine Kit:** only the 500 mL bottle. There is no photo of the full kit.
 - **Milk Thistle:** both photos show the Canadian label.
-- **Solaris 10 mL and 15 mL:** the photos don't clearly show which size.
+- **Solaris 10 mL:** the corrected photos show the 15 mL label. There is no photo of the 10 mL label.
 
 ## Before you start
 
