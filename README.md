@@ -2,7 +2,7 @@
 
 > **Building something new? Follow the brand guide: [docs/BRAND-GUIDE.md](docs/BRAND-GUIDE.md).** It covers all new pages, product templates, emails and swipe cards. Existing pages don't change unless the brand owner asks.
 >
-> **Logo:** Always use the real logo image. Never type the brand name in place of the logo. Use `img/logo_ink.png` on light backgrounds and `img/logo_bone.png` on navy.
+> **Logo:** Always use the real logo image. Never type the brand name in place of the logo. On new pages, use `docs/logo/logo_ink.png` on light backgrounds and `docs/logo/logo_bone.png` on navy (copy them into the new page's own image folder). The logo files in `img/` are the old logo, used by the existing page. Leave them as they are.
 >
 > **Photos, for now (Dec 21, 2026):** Only use photos from the approved set. Use a placeholder for anything else. Don't generate new AI product photos or use stock product photos. See the [approved list](docs/BRAND-GUIDE.md#approved-photos-by-product).
 
