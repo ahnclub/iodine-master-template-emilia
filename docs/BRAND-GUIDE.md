@@ -36,7 +36,7 @@ This covers every spot where a logo goes: headers, footers, emails, cards and gr
 
 > **Only use photos from the approved set. Use a placeholder for anything else. Don't generate new AI product photos or use stock product photos.**
 
-These 56 files (52 photos, 4 logos and icons) are the whole approved set as of Dec 22, 2026. Anything not listed needs a labeled placeholder on new work, including other photos already in this repo. If this section and section 07 of the guide differ, follow this section.
+These 66 files (62 photos, 4 logos and icons) are the whole approved set as of Dec 22, 2026, including 10 photos added that day. Anything not listed needs a labeled placeholder on new work, including other photos already in this repo. If this section and section 07 of the guide differ, follow this section.
 
 The photo files are not stored in this repo. Two are already here as smaller crops under other names, and are fine to use: `img/iodine_rocks.jpg` (from `split_iodine.jpg`) and `img/iodine_forest.jpg` (from `hero_activation.jpg`). The two current Activation logos are in `docs/logo/`. For any other photo, ask the brand owner for the file, giving the description and size below, and use a labeled placeholder until you have it.
 
@@ -88,7 +88,10 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 
 | File | Shows | Pixels | Larger version |
 |---|---|---|---|
-| `strip_press.jpg` | Coriander Seed Oil, Perfect Press | 895 x 597 |  |
+| `strip_press.jpg` | Coriander Seed Oil, Perfect Press | 895 x 597 | Yes, 895 x 1120 |
+| `activation-coriander-green-grasses.jpg` | Coriander Seed Oil lying in green grasses, black background | 831 x 1248 |  |
+| `activation-coriander-mossy-rock-leaf.jpg` | Coriander Seed Oil on mossy rock with a big leaf, brown background | 1024 x 1024 |  |
+| `activation-coriander-balancing-rock-seeds.jpg` | Coriander Seed Oil on a balancing rock with coriander plant and seeds, tan background (small images only) | 895 x 1120 |  |
 
 **Solaris**
 
@@ -125,6 +128,7 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 | (ask the brand owner) | Oceans Alive RECHARGE, underwater scene | 1662 x 2496 |  |
 | (ask the brand owner) | Oceans Alive RECHARGE on tree bark, green background | 1814 x 2272 |  |
 | `cs_oceans_recharge.png` | Oceans Alive RECHARGE (cut-out, small images only) | 304 x 304 |  |
+| `activation-recharge-ocean-rocks.jpg` | Oceans Alive RECHARGE on ocean rocks (small images only) | 832 x 1243 |  |
 
 **Perfect K2D3**
 
@@ -132,6 +136,8 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 |---|---|---|---|
 | (ask the brand owner) | Perfect K2D3 on moss and stones, black background | 1752 x 2336 |  |
 | `rail_k2d3.jpg` | Perfect K2D3 | 1200 x 450 | Yes, 1752 x 2336 |
+| `activation-k2d3-bare-branch-jungle.jpg` | Perfect K2D3 on a bare branch, green jungle | 887 x 1152 |  |
+| `activation-k2d3-mossy-log-forest.jpg` | Perfect K2D3 on a mossy log, sunny forest (small images only) | 1024 x 1024 |  |
 
 **Perfect Immune**
 
@@ -140,6 +146,20 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 | `Perfect-Immune.png` | Perfect Immune with plant, brown background | 1121 x 1403 |  |
 | `perfect_immune_rail.jpg` | Perfect Immune | 1121 x 590 | Yes, 1121 x 1403 |
 | `strip_bundles.jpg` | Perfect Immune | 894 x 596 | Yes, 1121 x 1403 |
+| `activation-immune-curved-branch.jpg` | Perfect Immune with plant, lighter brown background (small images only) | 894 x 1120 | Yes, 1121 x 1403 |
+
+**Perfect Nasal**
+
+| File | Shows | Pixels | Larger version |
+|---|---|---|---|
+| `activation-nasal-grapefruit-calla-lily.jpg` | Perfect Nasal on soil with grapefruit and calla lily, light background | 895 x 1120 |  |
+
+**Milk Thistle Oil**
+
+| File | Shows | Pixels | Larger version |
+|---|---|---|---|
+| `activation-milk-thistle-purple-heather.jpg` | Milk Thistle Oil lying in purple heather, Canadian label (small images only) | 831 x 1248 |  |
+| `activation-milk-thistle-moss-red-flowers.jpg` | Milk Thistle Oil on moss with dried red flowers, olive background, Canadian label (small images only) | 864 x 1159 |  |
 
 **Symptom Tracker and courses**
 
@@ -184,15 +204,13 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 
 ### Live products with no approved photo: use a placeholder
 
-Checked against the live shop on Dec 21, 2026 (13 of 26 products):
+Checked against the live shop on Dec 21, 2026, and updated for the photos added Dec 22 (11 of 26 products):
 
 - Perfect Uric
-- Perfect Nasal
 - Perfect K2 MK-7
 - Perfect Bliss
 - Amaranth
 - Black Sesame
-- Milk Thistle
 - Fifth Element Salt
 - Ease Deep Soak
 - The Activator
@@ -205,6 +223,7 @@ Covered, but only partly:
 - **Styrian Pumpkin Oil:** only in a group shot with two other oils (`pract_press.jpg` or its larger version).
 - **Perfect Iodine 125 mL:** only one 304-pixel cut-out, with the Canadian label.
 - **Perfect Iodine Kit:** only the 500 mL bottle. There is no photo of the full kit.
+- **Milk Thistle:** both photos show the Canadian label.
 - **Solaris 10 mL and 15 mL:** the photos don't clearly show which size.
 
 ## Before you start
