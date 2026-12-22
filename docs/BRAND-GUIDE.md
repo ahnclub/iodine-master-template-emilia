@@ -257,13 +257,13 @@ Deep navy, soft bone and a touch of gold. Thin, elegant headlines over dark, moo
 
 ## 01 · Colour
 
-### Deep navy ground, bone light, one accent at a time.
+### Light ground, navy as the accent, one accent at a time.
 
-Pages sit on Paper. Anything immersive (hero, cards, menus, footer) sits on Ink. Gold is for the one italic word on dark; Miron blue is for links, numbers, small marks and the italic word on light. A page is roughly 60% dark and 40% light, and it starts dark and ends dark. The muted naturals are for section dots and tints, never for large areas.
+Pages are mostly light. Lead with Paper, Bone and full photos. Use Ink for text, buttons, the slim top strip, the cart bar and the footer. No big navy sections. Product cards and menus still sit on Ink. Gold is for the one italic word on dark; Miron blue is for links, numbers, small marks and the italic word on light. The muted naturals are for section dots and tints, never for large areas.
 
 | Name | Hex | Use |
 |---|---|---|
-| Ink | #0E1B3D | Navy. Dark sections, footer, drawer, and text and headlines on light. |
+| Ink | #0E1B3D | Navy. Text, headlines, buttons, slim top strip, cart bar, footer and drawer. |
 | Ink 2 | #14244F | Card navy. Behind the product cards. |
 | Paper | #FBF9F5 | Default page background. |
 | Bone | #F2EEE6 | Text and buttons on navy. Also a second light background. |
@@ -437,7 +437,7 @@ Order matters: the pieces every page shares come first, so each later page inher
 ## Do and don't
 
 **Do**
-- Lead with navy and a dark bottle photo
+- Lead with cream or white and full photos
 - Keep headlines thin and short
 - Put one word in italics
 - Keep product card words big enough to read on a phone
