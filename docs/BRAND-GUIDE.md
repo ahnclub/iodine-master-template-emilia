@@ -181,7 +181,7 @@ Covered, but only partly:
 
 - The guide's footer says "the code wins" if a page and the guide disagree. That means the staged homepage it was built from, not the pages in this repo. The existing pages here use an earlier look (Newsreader, Inter Tight and JetBrains Mono), so don't copy their fonts or colors into new work.
 - `docs/` is reference only. It is listed in `.vercelignore`; never include it in a deployment.
-- Sections 01 to 08 are the guide's own words, with the glass values written out as CSS, apart from one photo storage note. "Builder notes" at the end were added for this copy and are not part of the guide.
+- Sections 01 to 08 are the guide's own words, with the glass values written out as CSS, apart from a few lines in section 07 that are left out. "Builder notes" at the end were added for this copy and are not part of the guide.
 
 ---
 
@@ -323,9 +323,9 @@ Reuse these shapes on the rest of the site before designing anything new.
 
 ## 07 · Photography
 
-### Real bottles, real places, cool light.
+### Cool light.
 
-Every photo on the site is a real Activation packshot or a real scene, re-exported from the full-res library. Product photos are warm against deep cool surroundings; lifestyle is quiet, no faces competing with the bottle.
+Product photos are warm against deep cool surroundings; lifestyle is quiet, no faces competing with the bottle.
 
 - Photo (Black Cumin Seed Oil on driftwood): Product hero: one bottle, one natural prop, amber-to-dark gradient behind.
 - Photo (Restore on stone): Same framing across the six, so the card row reads as a set.
