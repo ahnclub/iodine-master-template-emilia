@@ -1,5 +1,19 @@
 # Activation Products Website Brand Guide: Deep Winter
 
+> **Updated Dec 22, 2026.** This replaces the Dec 21, 2026 version of this guide. What changed:
+>
+> | | Dec 21 (old) | Dec 22 (use this) |
+> |---|---|---|
+> | Logo | With "by Ian", 1200 x 249 | Without "by Ian", 2164 x 303 |
+> | Small labels | Montserrat SemiBold 600, .3em | Montserrat Bold 700, 12px, .2em |
+> | Body text | Work Sans Light 300 | Work Sans Regular 400 |
+> | Card titles | Cormorant Garamond Light 300, 32–40px | Cormorant Garamond Regular 400, 32px |
+> | Glass panel | See-through navy, `rgba(14,27,61,.58)` | #55626B to #2B5A50 to #0E1B3D, with a solid navy fallback |
+> | The one italic word | Gold everywhere | Gold on dark, blue on light |
+> | Corners | 28px on panels and cards | 28px on large panels, 22px on cards |
+>
+> Copper is out. Anything the Dec 22 guide doesn't mention carries over from Dec 21.
+
 **Follow this for all NEW website pages and landers, product templates, emails and shoppable product swipe cards.** Adopted Dec 21, 2026. Existing pages don't change unless the brand owner asks.
 
 ## Logo rule
@@ -8,8 +22,13 @@
 
 | Background | File |
 |---|---|
-| Light (Paper, Bone, white) | [`img/logo_ink.png`](../img/logo_ink.png) |
-| Navy (Ink) | [`img/logo_bone.png`](../img/logo_bone.png) |
+| Light (Paper, Bone, white) | [`docs/logo/logo_ink.png`](logo/logo_ink.png) |
+| Navy (Ink) | [`docs/logo/logo_bone.png`](logo/logo_bone.png) |
+
+Both files are the new logo, without "by Ian" (Dec 22, 2026), 2164 x 303 with a transparent background. Never recolor or redraw them.
+
+- `docs/` is never deployed, so copy the logo into the new page's own image folder. The `logo_ink.png` and `logo_bone.png` in `img/` are the old logo, used by the existing page. Don't use those on new work, and don't overwrite them.
+- The left 4% of the image is empty. To line the logo up with the text below it, shift it left with `transform: translateX(-4%)`.
 
 This covers every spot where a logo goes: headers, footers, emails, cards and graphics. Ordinary sentences can still use the name. Give the image the alt text "Activation" so screen readers, and emails with images turned off, still show it.
 
@@ -19,7 +38,7 @@ This covers every spot where a logo goes: headers, footers, emails, cards and gr
 
 These 56 files (52 photos, 4 logos and icons) are the whole approved set as of Dec 22, 2026. Anything not listed needs a labeled placeholder on new work, including other photos already in this repo. If this section and section 07 of the guide differ, follow this section.
 
-The photo files are not stored in this repo. Two are already here as smaller crops under other names, and are fine to use: `img/iodine_rocks.jpg` (from `split_iodine.jpg`) and `img/iodine_forest.jpg` (from `hero_activation.jpg`). The two Activation logos are in `img/` too. For any other photo, ask the brand owner for the file, giving the description and size below, and use a labeled placeholder until you have it.
+The photo files are not stored in this repo. Two are already here as smaller crops under other names, and are fine to use: `img/iodine_rocks.jpg` (from `split_iodine.jpg`) and `img/iodine_forest.jpg` (from `hero_activation.jpg`). The two current Activation logos are in `docs/logo/`. For any other photo, ask the brand owner for the file, giving the description and size below, and use a labeled placeholder until you have it.
 
 **Where a larger version exists, ask for that one** and crop from it.
 
@@ -151,8 +170,8 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 
 | File | Shows | Pixels | Larger version |
 |---|---|---|---|
-| `logo_ink.png` | Activation logo, dark | 1200 x 249 |  |
-| `logo_bone.png` | Activation logo, light | 1200 x 249 |  |
+| `logo_ink.png` | Activation logo without "by Ian", navy | 2164 x 303 |  |
+| `logo_bone.png` | Activation logo without "by Ian", bone | 2164 x 303 |  |
 | `a_drop.png` | Logo mark | 240 x 240 |  |
 | `favicon.png` | Site icon | 64 x 64 |  |
 
@@ -190,51 +209,53 @@ Covered, but only partly:
 
 ## Before you start
 
-- The guide's footer says "the code wins" if a page and the guide disagree. That means the staged homepage it was built from, not the pages in this repo. The existing pages here use an earlier look (Newsreader, Inter Tight and JetBrains Mono), so don't copy their fonts or colors into new work.
+- This guide wins over the pages in this repo. Its Dec 22 values were measured from the live Deep Winter page. The existing pages here use an earlier look (Newsreader, Inter Tight and JetBrains Mono), so don't copy their fonts or colors into new work.
 - `docs/` is reference only. It is listed in `.vercelignore`; never include it in a deployment.
-- Sections 01 to 08 are the guide's own words, with the glass values written out as CSS, apart from a few lines in section 07 that are left out. "Builder notes" at the end were added for this copy and are not part of the guide.
+- Sections 01 to 08 are the Dec 21 guide's words with the Dec 22 values put in, and the glass values written out as CSS, apart from a few lines in section 07 that are left out. Section 09 is from the Dec 22 guide. "Builder notes" at the end were added for this copy and are not part of the guide.
 
 ---
 
 ## Masthead
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../img/logo_bone.png">
-  <img src="../img/logo_ink.png" alt="Activation" width="300">
+  <source media="(prefers-color-scheme: dark)" srcset="logo/logo_bone.png">
+  <img src="logo/logo_ink.png" alt="Activation" width="300">
 </picture>
 
 Website Brand Guide
 
 Deep Winter, *applied.*
 
-This is the system the new homepage is actually built from: the colours, type, glass, components and photo rules in the code, not an idea of them. Use it to make every other page on activationproducts.com look like it belongs to the same company.
+Deep navy, soft bone and a touch of gold. Thin, elegant headlines over dark, moody bottle photos. Use it to make every other page on activationproducts.com look like it belongs to the same company.
 
 - VOL. 02 · DEEP WINTER
-- SOURCE: THE STAGED HOMEPAGE, 21 DEC 2026
+- SOURCE: THE LIVE DEEP WINTER PAGE, MEASURED 22 DEC 2026
 - PARENT: DEEP WINTER BRAND MANUAL (OCT 2026)
 
 ## 01 · Colour
 
 ### Deep navy ground, bone light, one accent at a time.
 
-Pages sit on Paper. Anything immersive (hero, cards, menus, footer) sits on Ink. Gold is for the one italic word; Miron blue is for links, numbers and small marks. The muted naturals are for section dots and tints, never for large areas.
+Pages sit on Paper. Anything immersive (hero, cards, menus, footer) sits on Ink. Gold is for the one italic word on dark; Miron blue is for links, numbers, small marks and the italic word on light. A page is roughly 60% dark and 40% light, and it starts dark and ends dark. The muted naturals are for section dots and tints, never for large areas.
 
 | Name | Hex | Use |
 |---|---|---|
-| Ink | #0E1B3D | Body text, dark sections, footer, drawer. |
-| Ink 2 | #14244F | Card ground behind the blurred photo glow. |
+| Ink | #0E1B3D | Navy. Dark sections, footer, drawer, and text and headlines on light. |
+| Ink 2 | #14244F | Card navy. Behind the product cards. |
 | Paper | #FBF9F5 | Default page background. |
-| Bone | #F2EEE6 | Text on dark, primary button fill. |
-| Cool Gold | #A99F7B | The one italic word in a statement. Nothing else. |
-| Miron Blue | #1F2F7A | Links, step numbers, small accents. |
+| Bone | #F2EEE6 | Text and buttons on navy. Also a second light background. |
+| Cool Gold | #A99F7B | The one italic word on dark, plus tiny numbers. Never words on light. |
+| Miron Blue | #1F2F7A | Links, numbers, small accents, and the italic word on light. |
 | Sage | #8FA58B | Category dot · Perfect Elements. |
 | Sea | #7FA7B5 | Category dot · Perfect Press oils. |
 | Slate | #5B7896 | Category dot · bundles. |
 | Clay | #B98A7E | Category dot · courses. |
 | Stone | #D9D3C7 | Hairlines, dividers, quiet fills. |
-| Muted | #5E5D58 | Secondary copy and captions. |
+| Muted | #5E5D58 | Secondary copy and captions on light. |
+| Glass grey | #55626B | Where the glass panels start. |
+| Glass green | #2B5A50 | The middle of the glass panels, before they fade to navy. |
 
-Copper (#B8673A) is in the old palette and is deliberately overridden to Miron blue on this site. Don't reintroduce it.
+**No copper.** It was in an older palette (#B8673A). Use Miron blue instead.
 
 ## 02 · Type
 
@@ -242,13 +263,13 @@ Copper (#B8673A) is in the old palette and is deliberately overridden to Miron b
 
 Cormorant Garamond says it. Montserrat labels it. Work Sans explains it. A page that mixes these jobs stops looking like Activation.
 
-- **Cormorant Garamond Light · statements and titles · line-height .95–1.1 · letter-spacing −.01em**
+- **Cormorant Garamond · Light 300 for statements, Regular 400 for card titles · line-height .95–1.1 · letter-spacing −.01em on statements**
   - Sample: The protocol, *perfected.*
-  - Rule: One word per statement goes italic in Cool Gold — never two, never a whole phrase. Hero 52–112px, section heads 42–78px, card titles 32–40px.
-- **Montserrat SemiBold · labels, eyebrows, buttons, prices-as-labels**
+  - Rule: One word per statement goes italic, never two, never a whole phrase. Gold on dark, Miron blue on light. Hero 52px on a phone and 95px on a computer. Section heads 34–42px on a phone and up to 78px on a computer. Card titles 32px. Keep headlines thin and short, never heavy or bold.
+- **Montserrat · Bold 700 for labels and eyebrows, SemiBold 600 for buttons**
   - Sample: Ian's Core Six · Formulated by Ian Clark · Shop all products
-  - Rule: Always uppercase. Tracking .3em for eyebrows and kickers, .16em for buttons, .18em for pills. 11–12px. Never used for sentences.
-- **Work Sans Light 300 / Medium 500 · body, captions, data**
+  - Rule: Always uppercase. Tracking .2em for labels, eyebrows and kickers, .16em for buttons, .18em for pills. 12px. Never used for sentences.
+- **Work Sans · Regular 400 for body, captions and data, Medium 500 for bold**
   - Sample: Since 2007, Ian Clark's family-owned company has made raw, clean supplements in-house in Ontario, Canada. Body copy runs 15–17px at 1.55–1.6 line-height, 60–70 characters a line, in Ink on Paper or Bone at 86% on dark.
   - Rule: Medium 500 for bold inside body, nav links and prices. Numbers use lining figures.
 
@@ -256,14 +277,17 @@ Cormorant Garamond says it. Montserrat labels it. Work Sans explains it. A page 
 
 ### Everything that floats is *glass.*
 
-Two recipes only: dark glass over photography, light glaze over Paper. Both carry the same diagonal sheen, a 1px light edge and a long soft shadow. Copy these values rather than inventing a new blur.
+Two recipes only: the glass panel, and a light glaze over Paper. The panel is grey-green fading into navy, with a soft shine in the top corner. Both carry the same diagonal sheen, a 1px light edge and a long soft shadow. Copy these values rather than inventing a new blur.
 
-**Dark glass**
+**Glass panel**
 
 ```css
-background: var(--gl-sheen), rgba(14,27,61,.58);
-backdrop-filter: blur(18px) saturate(165%);
-border: 1px solid rgba(255,255,255,.22);
+background-color: #0E1B3D; /* navy fallback where gradients don't show */
+background-image:
+  linear-gradient(135deg, rgba(255,255,255,.24) 0%, rgba(255,255,255,.08) 28%, rgba(255,255,255,0) 52%), /* sheen */
+  linear-gradient(135deg, #55626B 0%, #2B5A50 52%, #0E1B3D 100%);
+color: #F2EEE6;
+border: 1px solid rgba(255,255,255,.20);
 box-shadow: inset 0 1px 0 rgba(255,255,255,.30), 0 24px 60px -24px rgba(9,17,40,.55);
 ```
 
@@ -280,7 +304,7 @@ backdrop-filter: blur(22px) saturate(170%);
 linear-gradient(135deg, rgba(255,255,255,.24) 0%, rgba(255,255,255,.08) 28%, rgba(255,255,255,0) 52%)
 ```
 
-Radii: 28px for panels and cards, 20–22px for rows and tiles, 18px for small chips, 999px for buttons.
+Radii: 28px for large panels, 22px for cards, 20–22px for rows and tiles, 18px for small chips, 999px for buttons.
 
 ## 04 · Buttons
 
@@ -290,7 +314,7 @@ Montserrat SemiBold 12px, .16em tracking, uppercase, 50px tall (42px in the nav)
 
 Samples shown: "Find your protocol →" (Bone fill), "Shop all products" (glass outline), "Primary on dark" (Bone fill).
 
-Bone fill = the one action we want. Glass outline = the alternative. Ink fill = the primary on Paper sections. One bone button per view.
+Bone fill = the one action we want, on dark. Glass outline = the alternative, on dark. Ink fill with Bone letters = the primary on light sections. Always a full pill, never square. One bone button per view.
 
 ## 05 · Components
 
@@ -300,17 +324,19 @@ Reuse these shapes on the rest of the site before designing anything new.
 
 - **Core Six product card**: Photo on top, its own image blurred 40px behind the card as a colour glow, glass text panel below.
   - Pill "CORE SIX 01" + category dot
-  - Serif title 40px, body at 86% opacity
+  - Serif title 32px Regular 400, body at 86% opacity
+  - Words big enough to read on a phone
   - Price as a Work Sans label, Shop button
   - Bestseller emblem top-left, 92px
+- **List card**: Paper background, 22px corners, thin Stone lines between rows, Miron blue "See more" link at the bottom. For a collection and its prices.
 - **Bestseller emblem**: Two hairline rings, caps running the band, the A-drop at centre on Miron ground.
   - Only on the six Core Six cards
   - Never on a bundle or a course
-- **Shop menu panel**: 420px dark-glass panel, 76px frosted tiles, one row per product, "Shop All Products" closing the panel.
+- **Shop menu panel**: 420px glass panel, 76px frosted tiles, one row per product, "Shop All Products" closing the panel.
   - Opens on hover, Esc closes it
   - Repeats inside the mobile drawer
-- **Eyebrow + statement**: Every section opens with a Montserrat eyebrow, then one serif statement with a single gold italic word.
-  - Eyebrow 11px, .3em tracking
+- **Eyebrow + statement**: Every section opens with a Montserrat eyebrow, then one serif statement with a single italic word (gold on dark, blue on light).
+  - Eyebrow 12px, Bold 700, .2em tracking
   - Never two statements in a row
 - **Section rhythm**: 1320px container, 32px gutters, 76px vertical padding, hairline rule between sections.
   - Full-bleed photo bands break the rhythm on purpose, once or twice a page
@@ -330,18 +356,18 @@ Reuse these shapes on the rest of the site before designing anything new.
 | Token | Value | Where |
 |---|---|---|
 | `--gl-sheen` | `135° white .24 → 0` | Every glass surface |
-| `--gl-dark` | `rgba(14,27,61,.58)` | Panels on photography |
-| `--gl-blur` | `blur(18px) saturate(165%)` | Panels, cards, nav |
+| `--gl-dark` | `135° #55626B → #2B5A50 52% → #0E1B3D` | Glass panels, always over solid Ink |
 | Panel width | `420px` | Shop menu |
 | Tile | `76px · radius 18px` | Menu rows |
 | Row gap | `18px` | Menu rows |
-| Panel radius | `28px` | Panels, cards, hero glass |
+| Panel radius | `28px` | Large panels, hero glass |
+| Card radius | `22px` | Product and list cards |
 
 ## 07 · Photography
 
 ### Cool light.
 
-Product photos are warm against deep cool surroundings; lifestyle is quiet, no faces competing with the bottle.
+Dark, quiet and natural. The bottle is the star, with light from one side. Product photos are warm against deep cool surroundings; lifestyle is quiet, no faces competing with the bottle.
 
 - Photo (Black Cumin Seed Oil on driftwood): Product hero: one bottle, one natural prop, amber-to-dark gradient behind.
 - Photo (Restore on stone): Same framing across the six, so the card row reads as a set.
@@ -369,15 +395,41 @@ Product photos are warm against deep cool surroundings; lifestyle is quiet, no f
 Order matters: the pieces every page shares come first, so each later page inherits the look instead of being redesigned.
 
 1. **Header, shop menu and footer**: One nav and one footer for every page. Do these first and every page moves at once.
-2. **Type and colour tokens**: Swap the site's variables to the twelve above, so headings, buttons and labels change everywhere without new layouts.
+2. **Type and colour tokens**: Swap the site's variables to the ones above, so headings, buttons and labels change everywhere without new layouts.
 3. **Buy box and cart**: The glass panel, pill buttons and price labels. Highest-traffic surface after the homepage; keep every existing cart feature.
 4. **Product pages**: Hero photo band, eyebrow + statement, Core Six card styling for related products.
 5. **Shop All and collections**: Card grid reusing the Core Six card exactly, category dots for the four families.
 6. **Learn, quizzes and account**: Last: these inherit nav, type and buttons, and only need their own section rhythm.
 
+## 09 · In emails
+
+### Same look, made simpler.
+
+- Start and end on navy. Go light in the middle.
+- One italic word: gold on navy, blue on light.
+- Body text at least 16px. Labels at least 13px, a little bigger than on the site.
+- Use a solid color where the site uses glass. Most inboxes can't show glass.
+- Apple Mail and iPhone Mail usually show the real fonts. Gmail and most Outlook usually show a backup, so set Georgia for headlines and Arial for everything else. This hasn't been tested in real inboxes yet.
+
+## Do and don't
+
+**Do**
+- Lead with navy and a dark bottle photo
+- Keep headlines thin and short
+- Put one word in italics
+- Keep product card words big enough to read on a phone
+- Use photos from the approved set
+
+**Don't**
+- No copper
+- No gold words on light backgrounds
+- No heavy, bold headlines
+- No square corners or square buttons
+- No typed-out logo
+
 ## Footer
 
-Built from the staged homepage on 21 December 2026. It documents what the code does today; if a page and this guide disagree, the code wins and this page gets updated. Product claims and the dietary-supplement disclaimer are unchanged by anything here.
+Measured from the live Deep Winter page on December 22, 2026. The shop, product and course pages still have the older look, so they aren't part of this guide. Product claims and the dietary-supplement disclaimer are unchanged by anything here.
 
 ---
 
@@ -389,25 +441,27 @@ Fonts:
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 ```
 
-This is the guide page's full stylesheet, unchanged except that embedded photos are replaced with `PHOTO`. The first block holds the design tokens. Class names such as `.glassdemo`, `.cmp` and `.sp-stage` belong to the guide page's own demos, so take the values and rename as needed.
+This is the Dec 21 guide page's stylesheet with the Dec 22 values put in and embedded photos replaced with `PHOTO`. The first block holds the design tokens. Class names such as `.glassdemo`, `.cmp` and `.sp-stage` belong to the guide page's own demos, so take the values and rename as needed.
 
 ```css
-:root{--ink:#0E1B3D;--ink2:#14244F;--bone:#F2EEE6;--paper:#FBF9F5;--stone:#D9D3C7;--copper:#B8673A;--sage:#8FA58B;--sea:#7FA7B5;--slate:#5B7896;--clay:#B98A7E;--lav:#9A90B5;--muted:#5E5D58;--gold:#A99F7B;--miron:#1F2F7A;
+:root{--ink:#0E1B3D;--ink2:#14244F;--bone:#F2EEE6;--paper:#FBF9F5;--stone:#D9D3C7;--sage:#8FA58B;--sea:#7FA7B5;--slate:#5B7896;--clay:#B98A7E;--muted:#5E5D58;--gold:#A99F7B;--miron:#1F2F7A;--glass-grey:#55626B;--glass-green:#2B5A50;
 --serif:"Cormorant Garamond",Georgia,serif;--sans:"Work Sans",Helvetica,Arial,sans-serif;--mono:"Montserrat",Helvetica,Arial,sans-serif;
 --gl-sheen:linear-gradient(135deg,rgba(255,255,255,.24) 0%,rgba(255,255,255,.08) 28%,rgba(255,255,255,0) 52%);
---gl-dark:rgba(14,27,61,.58);--gl-light:linear-gradient(135deg,rgba(255,255,255,.72),rgba(236,240,238,.55));
---gl-edge:rgba(255,255,255,.22);--gl-blur:blur(18px) saturate(165%);
+--gl-dark:linear-gradient(135deg,#55626B 0%,#2B5A50 52%,#0E1B3D 100%);--gl-light:linear-gradient(135deg,rgba(255,255,255,.72),rgba(236,240,238,.55));
+--gl-edge:rgba(255,255,255,.20);
 --gl-shadow:inset 0 1px 0 rgba(255,255,255,.30),inset 0 0 0 1px rgba(255,255,255,.04),0 24px 60px -24px rgba(9,17,40,.55)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);font-weight:400;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 b,strong{font-weight:500}
 .wrap{max-width:1320px;margin:0 auto;padding:0 32px}
-.eyebrow{font-family:var(--mono);font-weight:600;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.eyebrow{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
 h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-.01em}
-h1 em,h2 em{font-style:italic;color:var(--gold)}
+h3{font-size:32px;font-weight:400;letter-spacing:0}
+em{font-style:italic;color:var(--miron)}
+.mast em,.gl-dark em,.sp-panel em,footer em{color:var(--gold)}
 p{line-height:1.6}
 .note{font-size:14.5px;color:var(--muted);line-height:1.65;max-width:62ch}
 /* masthead */
@@ -415,10 +469,10 @@ p{line-height:1.6}
 .mast .bg{position:absolute;inset:0;background:url(PHOTO) center/cover;transform:scale(1.06)}
 .mast::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,17,40,.86) 0%,rgba(9,17,40,.55) 55%,rgba(9,17,40,.25) 100%)}
 .mast .inner{position:relative;z-index:2}
-.mast h1{font-size:clamp(44px,6vw,86px);line-height:.98;max-width:14ch;margin:18px 0 20px}
+.mast h1{font-size:clamp(52px,6.6vw,95px);line-height:.95;max-width:14ch;margin:18px 0 20px}
 .mast p{max-width:54ch;font-size:17px;opacity:.9}
 .mast .gl{display:inline-block;margin-top:26px;padding:14px 18px;border-radius:18px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;line-height:2;
- background:var(--gl-sheen),var(--gl-dark);backdrop-filter:var(--gl-blur);border:1px solid var(--gl-edge);box-shadow:var(--gl-shadow)}
+ background-color:var(--ink);background-image:var(--gl-sheen),var(--gl-dark);border:1px solid var(--gl-edge);box-shadow:var(--gl-shadow)}
 /* sections */
 section{padding:76px 0;border-top:1px solid rgba(14,27,61,.10)}
 section>.wrap>.eyebrow{color:var(--miron);margin-bottom:12px}
@@ -435,18 +489,18 @@ section h2{font-size:clamp(34px,3.6vw,52px);margin-bottom:10px}
 /* type */
 .type{display:grid;gap:22px}
 .type .row{background:#fff;border:1px solid rgba(14,27,61,.10);border-radius:22px;padding:28px 30px}
-.type .spec{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--miron);margin-bottom:14px}
+.type .spec{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--miron);margin-bottom:14px}
 .type .s1{font-family:var(--serif);font-weight:300;font-size:clamp(36px,4.4vw,64px);line-height:1}
-.type .s2{font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+.type .s2{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
 .type .s3{font-size:17px;line-height:1.6;max-width:66ch}
 .type .rule{margin-top:14px;font-size:13.5px;color:var(--muted);line-height:1.6}
 /* glass demo */
 .glassdemo{position:relative;border-radius:28px;overflow:hidden;padding:34px;background:url(PHOTO) center/cover}
 .glassdemo .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.gl-dark,.gl-light{border-radius:24px;padding:22px 24px}
-.gl-dark{color:var(--bone);background:var(--gl-sheen),var(--gl-dark);backdrop-filter:var(--gl-blur);border:1px solid var(--gl-edge);box-shadow:var(--gl-shadow)}
+.gl-dark,.gl-light{border-radius:28px;padding:22px 24px}
+.gl-dark{color:var(--bone);background-color:var(--ink);background-image:var(--gl-sheen),var(--gl-dark);border:1px solid var(--gl-edge);box-shadow:var(--gl-shadow)}
 .gl-light{color:var(--ink);background:var(--gl-light);backdrop-filter:blur(22px) saturate(170%);border:1px solid rgba(255,255,255,.6);box-shadow:inset 0 -1px 0 rgba(255,255,255,.6),0 10px 30px -18px rgba(14,27,61,.35)}
-.gl-dark b,.gl-light b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px}
+.gl-dark b,.gl-light b{display:block;font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px}
 .gl-dark code,.gl-light code{font-family:var(--mono);font-size:11.5px;line-height:1.9;letter-spacing:.02em;opacity:.9}
 /* buttons */
 .btns{display:flex;gap:14px;flex-wrap:wrap;align-items:center;background:var(--ink);padding:28px;border-radius:24px}
@@ -458,18 +512,18 @@ section h2{font-size:clamp(34px,3.6vw,52px);margin-bottom:10px}
 /* component cards */
 .cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
 .cmp .c{background:#fff;border:1px solid rgba(14,27,61,.10);border-radius:22px;padding:24px 26px}
-.cmp .c h3{font-size:26px;margin-bottom:8px}
+.cmp .c h3{font-size:32px;margin-bottom:8px}
 .cmp .c p{font-size:14.5px;color:var(--muted)}
 .cmp .c ul{margin:12px 0 0 18px;font-size:14px;color:var(--muted);line-height:1.75}
 /* shop panel demo */
 .panelrow{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:34px;align-items:start}
 .sp-stage{border-radius:28px;padding:30px;background:url(PHOTO) center/cover}
-.sp-panel{width:100%;max-width:420px;padding:18px 18px 16px;border-radius:28px;color:#F7F7F9;background:var(--gl-sheen),rgba(14,27,61,.80);backdrop-filter:blur(24px) saturate(160%);border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 30px 70px -30px rgba(8,14,28,.75)}
-.sp-head{font-family:var(--mono);font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(232,236,242,.8);padding:6px 8px 12px}
+.sp-panel{width:100%;max-width:420px;padding:18px 18px 16px;border-radius:28px;color:#F7F7F9;background-color:var(--ink);background-image:var(--gl-sheen),var(--gl-dark);border:1px solid var(--gl-edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 30px 70px -30px rgba(8,14,28,.75)}
+.sp-head{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(232,236,242,.8);padding:6px 8px 12px}
 .sp-row{display:flex;align-items:center;gap:18px;padding:7px;border-radius:20px}
 .sp-tile{flex:none;width:76px;height:76px;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,rgba(255,255,255,.20) 0%,rgba(255,255,255,.08) 55%,rgba(255,255,255,.04) 100%),rgba(120,136,156,.22);border:1px solid rgba(255,255,255,.20);box-shadow:inset 0 1px 0 rgba(255,255,255,.28)}
 .sp-tile img{width:100%;height:100%;object-fit:contain}
-.sp-txt small{font-family:var(--mono);font-weight:700;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(232,236,242,.72)}
+.sp-txt small{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(232,236,242,.72)}
 .sp-txt b{display:block;font-weight:500;font-size:18px;color:#fff;margin-top:3px}
 .sp-txt i{font-style:normal;font-size:13.5px;color:rgba(232,236,242,.82)}
 /* photography */
@@ -481,12 +535,12 @@ section h2{font-size:clamp(34px,3.6vw,52px);margin-bottom:10px}
 .rules div{border-radius:20px;padding:20px 22px;border:1px solid rgba(14,27,61,.12)}
 .rules .do{background:rgba(143,165,139,.12);border-color:rgba(143,165,139,.45)}
 .rules .dont{background:rgba(185,138,126,.12);border-color:rgba(185,138,126,.45)}
-.rules b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+.rules b{display:block;font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
 .rules ul{margin-left:17px;font-size:14.5px;line-height:1.8;color:var(--muted)}
 /* tokens table */
 table{width:100%;border-collapse:collapse;font-size:14.5px}
 th,td{text-align:left;padding:12px 14px;border-bottom:1px solid rgba(14,27,61,.10);vertical-align:top}
-th{font-family:var(--mono);font-weight:600;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--miron)}
+th{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--miron)}
 td code{font-family:var(--mono);font-size:12.5px;color:var(--ink)}
 td:last-child{color:var(--muted)}
 /* rollout */
@@ -510,22 +564,20 @@ footer p{font-size:14.5px;opacity:.82;max-width:70ch;margin-top:12px}
 
 | Topic | What it says | Use |
 |---|---|---|
-| Glass | "Two recipes only", but the shop menu panel uses a third (navy .80, blur 24px, saturate 160%) | Dark glass everywhere; the third recipe for the shop menu panel only |
-| Prices | Montserrat "prices-as-labels" in the type heading, Work Sans in the type rule and the card spec | Work Sans Medium 500 |
-| Ink button | Described as the primary on Paper, but never shown (the third sample is Bone on dark) | `.btn-ink`: Ink fill, Bone text |
-| Glass radius | Rule says 28px for panels and cards, the glass samples use 24px | 28px |
+| Prices | The Dec 21 guide called prices Montserrat labels in one place and Work Sans in two others | Work Sans Medium 500 |
+| Glass on product cards | The Dec 22 guide draws the panel as a solid gradient, but says the live site's cards pick up the photo's colors | The glass panel recipe in section 03 |
 
 The "Use" column is a working choice, not a brand ruling.
 
 **Contrast (calculated)**
 
-- Cool Gold on Paper is 2.5:1, below the 3:1 minimum for large text. Keep gold to the one large italic word, as the guide says, and never put essential information in it alone. Gold on Ink is 6.4:1.
+- Cool Gold on Ink is 6.4:1. On Paper it is only 2.5:1, so use Miron Blue there.
+- On the glass panel, gold is 3.0:1 on the green and 2.4:1 on the grey. Keep a gold word large and toward the navy corner.
+- Bone on the glass panel is 6.8:1 on the green and 5.4:1 on the grey, and about 3:1 in the brightest top-left corner. Keep small text out of that corner.
 - Miron Blue on Ink is 1.4:1, which is unreadable. Use Miron Blue on light backgrounds only (11.4:1 on Paper).
 - Ink on Bone is 14.6:1 and Muted on Paper is 6.3:1.
 
-**Colors in the CSS that are not in the palette:** `--copper` #B8673A (the guide says not to use it) and `--lav` #9A90B5 (defined, no stated use). Leave both out.
-
-**Not covered by the guide:** the logo (follow the logo rule at the top), voice and tone, claims rules (it only says product claims and the dietary-supplement disclaimer are unchanged), email layout and swipe cards. For the last two, as a starting point:
+**Not covered by the guide:** voice and tone, claims rules (it only says product claims and the dietary-supplement disclaimer are unchanged) and swipe cards. As a starting point:
 
 - **Swipe cards:** build from the "Core Six product card" in section 05. The shopper swipes by hand; no autoplay. The Bestseller emblem goes only on the six Core Six products, never on a bundle or a course.
-- **Emails:** put the logo image at the top, never the typed name. Use the same colors, type roles and three button styles. Many email apps ignore web fonts and `backdrop-filter`, so set fallback fonts (Georgia for Cormorant Garamond, Arial or Helvetica for the other two) and use a solid Ink panel instead of glass.
+- **Emails:** follow section 09. Put the logo image at the top, never the typed name, and use the same three button styles.
