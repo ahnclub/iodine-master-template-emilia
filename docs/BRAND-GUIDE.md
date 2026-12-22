@@ -2,6 +2,17 @@
 
 **Follow this for all NEW website pages and landers, product templates, emails and shoppable product swipe cards.** Adopted Dec 21, 2026. Existing pages don't change unless the brand owner asks.
 
+## Logo rule
+
+> **Always use the real logo image. Never type the brand name in place of the logo.**
+
+| Background | File |
+|---|---|
+| Light (Paper, Bone, white) | [`img/logo_ink.png`](../img/logo_ink.png) |
+| Navy (Ink) | [`img/logo_bone.png`](../img/logo_bone.png) |
+
+This covers every spot where a logo goes: headers, footers, emails, cards and graphics. Ordinary sentences can still use the name. Give the image the alt text "Activation" so screen readers, and emails with images turned off, still show it.
+
 ## Photo rule (for now, Dec 21, 2026)
 
 > **Only use photos from the approved set. Use a placeholder for anything else. Don't generate new AI product photos or use stock product photos.**
@@ -187,7 +198,12 @@ Covered, but only partly:
 
 ## Masthead
 
-Activation Products · Website Brand Guide
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../img/logo_bone.png">
+  <img src="../img/logo_ink.png" alt="Activation" width="300">
+</picture>
+
+Website Brand Guide
 
 Deep Winter, *applied.*
 
@@ -509,7 +525,7 @@ The "Use" column is a working choice, not a brand ruling.
 
 **Colors in the CSS that are not in the palette:** `--copper` #B8673A (the guide says not to use it) and `--lav` #9A90B5 (defined, no stated use). Leave both out.
 
-**Not covered by the guide:** logo rules and files, voice and tone, claims rules (it only says product claims and the dietary-supplement disclaimer are unchanged), email layout and swipe cards. For the last two, as a starting point:
+**Not covered by the guide:** the logo (follow the logo rule at the top), voice and tone, claims rules (it only says product claims and the dietary-supplement disclaimer are unchanged), email layout and swipe cards. For the last two, as a starting point:
 
 - **Swipe cards:** build from the "Core Six product card" in section 05. The shopper swipes by hand; no autoplay. The Bestseller emblem goes only on the six Core Six products, never on a bundle or a course.
-- **Emails:** use the same colors, type roles and three button styles. Many email apps ignore web fonts and `backdrop-filter`, so set fallback fonts (Georgia for Cormorant Garamond, Arial or Helvetica for the other two) and use a solid Ink panel instead of glass.
+- **Emails:** put the logo image at the top, never the typed name. Use the same colors, type roles and three button styles. Many email apps ignore web fonts and `backdrop-filter`, so set fallback fonts (Georgia for Cormorant Garamond, Arial or Helvetica for the other two) and use a solid Ink panel instead of glass.

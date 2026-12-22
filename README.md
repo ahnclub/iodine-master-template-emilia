@@ -2,6 +2,8 @@
 
 > **Building something new? Follow the brand guide: [docs/BRAND-GUIDE.md](docs/BRAND-GUIDE.md).** It covers all new pages, product templates, emails and swipe cards. Existing pages don't change unless the brand owner asks.
 >
+> **Logo:** Always use the real logo image. Never type the brand name in place of the logo. Use `img/logo_ink.png` on light backgrounds and `img/logo_bone.png` on navy.
+>
 > **Photos, for now (Dec 21, 2026):** Only use photos from the approved set. Use a placeholder for anything else. Don't generate new AI product photos or use stock product photos. See the [approved list](docs/BRAND-GUIDE.md#approved-photos-by-product).
 
 **What this is:** a standalone copy of the Perfect Iodine product page.
