@@ -11,6 +11,7 @@
 > | Glass panel | See-through navy, `rgba(14,27,61,.58)` | #55626B to #2B5A50 to #0E1B3D, with a solid navy fallback |
 > | The one italic word | Gold everywhere | Gold on dark, blue on light |
 > | Page colors | About 60% dark and 40% light, led by navy | Light sections, full photos and the Instagram tones (see [Page tones](#page-tones)) |
+> | Swipe cards | Not covered | A gradient on every card (see [Swipe cards](#swipe-cards)) |
 > | Corners | 28px on panels and cards | 28px on large panels, 22px on cards |
 >
 > Copper is out. Anything the Dec 22 guide doesn't mention carries over from Dec 21.
@@ -387,6 +388,34 @@ Reuse these shapes on the rest of the site before designing anything new.
   - Hero background parallax .18
   - No bounce, no pulse, no autoplay carousels
 
+### Swipe cards
+
+The picture cards shoppers swipe at the top of a product page. Every new card sits on a gradient you can clearly see at phone size.
+
+| Card | Tone | Value | Words |
+|---|---|---|---|
+| First card | The Instagram green blend | `linear-gradient(135deg,#55626B 0%,#2B5A50 52%,#0E1B3D 100%)` | Bone |
+| Benefits | Mist into soft green | `linear-gradient(160deg,#EEF0EC 0%,#E4E9E5 20%,#A9BCA6 90%)` | Ink |
+| Ingredients | Golden sand | `linear-gradient(155deg,#F7EFDD 0%,#EBDCB9 42%,#C2AB6E 100%)` | Ink |
+| Compare | The green blend again | `linear-gradient(200deg,#55626B 0%,#2B5A50 52%,#0E1B3D 100%)` | Bone |
+| Review | Navy into teal | `linear-gradient(165deg,#0E1B3D 0%,#0D4B51 60%,#15686B 100%)` | Bone |
+| Price | Sand into pale blue | `linear-gradient(195deg,#EBDCB9 0%,#F2EEE6 32%,#C3D3D6 68%,#9FB3B7 100%)` | Ink |
+| Second ingredient tile | Ocean teal | `linear-gradient(145deg,#15686B 0%,#0D4B51 46%,#052329 100%)` | Bone |
+| Price box | Green blend | `linear-gradient(110deg,#55626B 0%,#2B5A50 52%,#0E1B3D 100%)` | Bone |
+| Glass panel, light cards | See-through white | `linear-gradient(145deg,rgba(255,255,255,.86),rgba(255,255,255,.30))` | Ink |
+| Glass panel, dark cards | See-through navy | `linear-gradient(150deg,rgba(14,27,61,.12),rgba(14,27,61,.50))` | Bone |
+
+- No flat backgrounds, and never a whole set in navy.
+- The Instagram green blend leads: the first card, the compare card and the price box.
+- Panels are glass or soft gradients.
+- Small gold words, and the italic word on dark cards, are soft gold: #DCD4B8. No copper.
+- Large type that reads on a phone. Same card layouts as before.
+- Saved cards stay as they are.
+- On light cards the italic word is Miron blue, and small print is #24313A.
+- A second review card uses the green blend at 160deg. A third uses Ocean teal at 215deg.
+- The shopper swipes by hand. No autoplay.
+- The Bestseller emblem goes only on the six Core Six products, never on a bundle or a course.
+
 ## 06 · The shop menu, in place
 
 ### How a panel sits on a photo.
@@ -625,7 +654,7 @@ The "Use" column is a working choice, not a brand ruling.
 - Miron Blue on Ink is 1.4:1, which is unreadable. Use Miron Blue on light backgrounds only (11.4:1 on Paper).
 - Ink on Bone is 14.6:1 and Muted on Paper is 6.3:1.
 
-**Not covered by the guide:** voice and tone, claims rules (it only says product claims and the dietary-supplement disclaimer are unchanged) and swipe cards. As a starting point:
+**Not covered by the guide:** voice and tone, and claims rules (it only says product claims and the dietary-supplement disclaimer are unchanged). As a starting point:
 
-- **Swipe cards:** build from the "Core Six product card" in section 05. The shopper swipes by hand; no autoplay. The Bestseller emblem goes only on the six Core Six products, never on a bundle or a course.
+- **Swipe cards:** follow "Swipe cards" in section 05.
 - **Emails:** follow section 09. Put the logo image at the top, never the typed name, and use the same three button styles.
