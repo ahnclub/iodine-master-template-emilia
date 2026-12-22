@@ -36,9 +36,9 @@ This covers every spot where a logo goes: headers, footers, emails, cards and gr
 
 > **Only use photos from the approved set. Use a placeholder for anything else. Don't generate new AI product photos or use stock product photos.**
 
-These 68 files (64 photos, 4 logos and icons) are the whole approved set as of Dec 22, 2026, including 10 photos added that day and 2 Solaris photos with a corrected label. Anything not listed needs a labeled placeholder on new work, including other photos already in this repo. If this section and section 07 of the guide differ, follow this section.
+These 68 files (64 photos, 4 logos and icons) are the whole approved set as of Dec 22, 2026, including 10 photos added that day and 2 Solaris photos with a corrected label. The label words on 23 more of them were corrected Dec 22, 2026 (marked ‡). Anything not listed needs a labeled placeholder on new work, including other photos already in this repo. If this section and section 07 of the guide differ, follow this section.
 
-The photo files are not stored in this repo. Two are already here as smaller crops under other names, and are fine to use: `img/iodine_rocks.jpg` (from `split_iodine.jpg`) and `img/iodine_forest.jpg` (from `hero_activation.jpg`). The two current Activation logos are in `docs/logo/`. For any other photo, ask the brand owner for the file, giving the description and size below, and use a labeled placeholder until you have it.
+The photo files are not stored in this repo. Two are already here as smaller crops under other names, and are fine to use: `img/iodine_rocks.jpg` (from `split_iodine.jpg`) and `img/iodine_forest.jpg` (from `hero_activation.jpg` before its label was corrected, so its small gold seal still has the old wording). The two current Activation logos are in `docs/logo/`. For any other photo, ask the brand owner for the file, giving the description and size below, and use a labeled placeholder until you have it.
 
 **Where a larger version exists, ask for that one** and crop from it.
 
@@ -61,19 +61,19 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 
 | File | Shows | Pixels | Larger version |
 |---|---|---|---|
-| (ask the brand owner) | Black Cumin Seed Oil on driftwood, amber background | 1752 x 2336 |  |
-| `card_blackcumin.jpg` | Black Cumin Seed Oil | 1600 x 1360 | Yes, 1752 x 2336 |
-| (ask the brand owner) | Black Cumin Seed Oil with red leaf and flowers | 1817 x 2272 |  |
-| `perfect_press.jpg` | Black Cumin Seed Oil | 900 x 765 | Yes, 1817 x 2272 |
-| (ask the brand owner) | Black Cumin Seed Oil with poppy heads, black background | 1695 x 2398 |  |
+| (ask the brand owner) | Black Cumin Seed Oil on driftwood, amber background ‡ | 1752 x 2336 |  |
+| `card_blackcumin.jpg` | Black Cumin Seed Oil ‡ | 1600 x 1360 | Yes, 1752 x 2336 |
+| (ask the brand owner) | Black Cumin Seed Oil with red leaf and flowers ‡ | 1817 x 2272 |  |
+| `perfect_press.jpg` | Black Cumin Seed Oil ‡ | 900 x 765 | Yes, 1817 x 2272 |
+| (ask the brand owner) | Black Cumin Seed Oil with poppy heads, black background ‡ | 1695 x 2398 |  |
 | `cs_card_blackcumin.png` | Black Cumin Seed Oil (cut-out, small images only) | 304 x 304 |  |
 
 **Group shots**
 
 | File | Shows | Pixels | Larger version |
 |---|---|---|---|
-| (ask the brand owner) | Perfect Iodine 500 mL and Black Cumin Seed Oil by a forest stream | 3004 x 1344 |  |
-| `hero_activation.jpg` | Perfect Iodine 500 mL and Black Cumin Seed Oil | 2400 x 1074 | Yes, 3004 x 1344 |
+| (ask the brand owner) | Perfect Iodine 500 mL and Black Cumin Seed Oil by a forest stream ‡ | 3004 x 1344 |  |
+| `hero_activation.jpg` | Perfect Iodine 500 mL and Black Cumin Seed Oil ‡ | 2400 x 1074 | Yes, 3004 x 1344 |
 | (ask the brand owner) | Black Cumin Seed Oil, Five Seed Blend and Styrian Pumpkin Oil | 2720 x 1530 |  |
 | `pract_press.jpg` | Black Cumin Seed Oil, Five Seed Blend and Styrian Pumpkin Oil | 2000 x 1125 | Yes, 2720 x 1530 |
 
@@ -81,17 +81,17 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 
 | File | Shows | Pixels | Larger version |
 |---|---|---|---|
-| (ask the brand owner) | Five Seed Blend, two bottles, teal background | 2494 x 1664 |  |
-| `hero_fiveseed.jpg` | Five Seed Blend | 1600 x 1067 | Yes, 2494 x 1664 |
+| (ask the brand owner) | Five Seed Blend, two bottles, teal background ‡ | 2494 x 1664 |  |
+| `hero_fiveseed.jpg` | Five Seed Blend ‡ | 1600 x 1067 | Yes, 2494 x 1664 |
 
 **Coriander Seed Oil**
 
 | File | Shows | Pixels | Larger version |
 |---|---|---|---|
-| `strip_press.jpg` | Coriander Seed Oil, Perfect Press | 895 x 597 | Yes, 895 x 1120 |
+| `strip_press.jpg` | Coriander Seed Oil, Perfect Press ‡ | 895 x 597 | Yes, 895 x 1120 |
 | `activation-coriander-green-grasses.jpg` | Coriander Seed Oil lying in green grasses, black background | 831 x 1248 |  |
 | `activation-coriander-mossy-rock-leaf.jpg` | Coriander Seed Oil on mossy rock with a big leaf, brown background | 1024 x 1024 |  |
-| `activation-coriander-balancing-rock-seeds.jpg` | Coriander Seed Oil on a balancing rock with coriander plant and seeds, tan background (small images only) | 895 x 1120 |  |
+| `activation-coriander-balancing-rock-seeds.jpg` | Coriander Seed Oil on a balancing rock with coriander plant and seeds, tan background (small images only) ‡ | 895 x 1120 |  |
 
 **Solaris**
 
@@ -115,29 +115,29 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 
 | File | Shows | Pixels | Larger version |
 |---|---|---|---|
-| (ask the brand owner) | Restore on stone, green background | 1664 x 2480 |  |
-| `card_restore.jpg` | Restore | 1498 x 1273 | Yes, 1664 x 2480 |
-| `orbit_restore.jpg` | Restore | 1200 x 1200 | Yes, 1664 x 2480 |
-| `oceans_alive.jpg` | **Shows Restore**, not Oceans Alive, despite the file name | 900 x 765 | Yes, 1664 x 2480 |
+| (ask the brand owner) | Restore on stone, green background ‡ | 1664 x 2480 |  |
+| `card_restore.jpg` | Restore ‡ | 1498 x 1273 | Yes, 1664 x 2480 |
+| `orbit_restore.jpg` | Restore ‡ | 1200 x 1200 | Yes, 1664 x 2480 |
+| `oceans_alive.jpg` | **Shows Restore**, not Oceans Alive, despite the file name ‡ | 900 x 765 | Yes, 1664 x 2480 |
 | `cs_card_restore.png` | Restore (cut-out, small images only) | 228 x 228 |  |
 
 **Oceans Alive RECHARGE**
 
 | File | Shows | Pixels | Larger version |
 |---|---|---|---|
-| (ask the brand owner) | Oceans Alive RECHARGE on wood with sea salt, light background | 1662 x 2496 |  |
-| `oceans_recharge.jpg` | Oceans Alive RECHARGE | 1600 x 1360 | Yes, 1662 x 2496 |
-| (ask the brand owner) | Oceans Alive RECHARGE, underwater scene | 1662 x 2496 |  |
+| (ask the brand owner) | Oceans Alive RECHARGE on wood with sea salt, light background ‡ | 1662 x 2496 |  |
+| `oceans_recharge.jpg` | Oceans Alive RECHARGE ‡ | 1600 x 1360 | Yes, 1662 x 2496 |
+| (ask the brand owner) | Oceans Alive RECHARGE, underwater scene ‡ | 1662 x 2496 |  |
 | (ask the brand owner) | Oceans Alive RECHARGE on tree bark, green background | 1814 x 2272 |  |
 | `cs_oceans_recharge.png` | Oceans Alive RECHARGE (cut-out, small images only) | 304 x 304 |  |
-| `activation-recharge-ocean-rocks.jpg` | Oceans Alive RECHARGE on ocean rocks (small images only) | 832 x 1243 |  |
+| `activation-recharge-ocean-rocks.jpg` | Oceans Alive RECHARGE on ocean rocks (small images only) ‡ | 832 x 1243 |  |
 
 **Perfect K2D3**
 
 | File | Shows | Pixels | Larger version |
 |---|---|---|---|
-| (ask the brand owner) | Perfect K2D3 on moss and stones, black background | 1752 x 2336 |  |
-| `rail_k2d3.jpg` | Perfect K2D3 | 1200 x 450 | Yes, 1752 x 2336 |
+| (ask the brand owner) | Perfect K2D3 on moss and stones, black background ‡ | 1752 x 2336 |  |
+| `rail_k2d3.jpg` | Perfect K2D3 ‡ | 1200 x 450 | Yes, 1752 x 2336 |
 | `activation-k2d3-bare-branch-jungle.jpg` | Perfect K2D3 on a bare branch, green jungle | 887 x 1152 |  |
 | `activation-k2d3-mossy-log-forest.jpg` | Perfect K2D3 on a mossy log, sunny forest (small images only) | 1024 x 1024 |  |
 
@@ -160,8 +160,8 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 
 | File | Shows | Pixels | Larger version |
 |---|---|---|---|
-| `activation-milk-thistle-purple-heather.jpg` | Milk Thistle Oil lying in purple heather, Canadian label (small images only) | 831 x 1248 |  |
-| `activation-milk-thistle-moss-red-flowers.jpg` | Milk Thistle Oil on moss with dried red flowers, olive background, Canadian label (small images only) | 864 x 1159 |  |
+| `activation-milk-thistle-purple-heather.jpg` | Milk Thistle Oil lying in purple heather, Canadian label (small images only) ‡ | 831 x 1248 |  |
+| `activation-milk-thistle-moss-red-flowers.jpg` | Milk Thistle Oil on moss with dried red flowers, olive background, Canadian label (small images only) ‡ | 864 x 1159 |  |
 
 **Symptom Tracker and courses**
 
@@ -197,6 +197,8 @@ The photo files are not stored in this repo. Two are already here as smaller cro
 | `a_drop.png` | Logo mark | 240 x 240 |  |
 | `favicon.png` | Site icon | 64 x 64 |  |
 
+‡ Label words corrected Dec 22, 2026. The picture, file name and pixel size are the same as before. Use the corrected version.
+
 **Watch out for**
 
 - `hero_forest.jpg` is not on the usable list. It shows a different brand's bottle, waiting for the owner's confirmation. Don't use it.
@@ -225,7 +227,7 @@ Covered, but only partly:
 - **Styrian Pumpkin Oil:** only in a group shot with two other oils (`pract_press.jpg` or its larger version).
 - **Perfect Iodine 125 mL:** only one 304-pixel cut-out, with the Canadian label.
 - **Perfect Iodine Kit:** only the 500 mL bottle. There is no photo of the full kit.
-- **Milk Thistle:** both photos show the Canadian label.
+- **Milk Thistle:** both photos show the Canadian label. The label words were corrected Dec 22, 2026. Still open: whether the Canadian label is OK to use.
 - **Solaris 10 mL:** the corrected photos show the 15 mL label. There is no photo of the 10 mL label.
 
 ## Before you start
